@@ -36,7 +36,7 @@
     "value": {
       "precipitation_hours": 9.0,
       "precipitation_sum_mm": 4.5,
-      "temperature_2m_max_c": 36.3,
+      "temperature_2m_max_c": 36.2,
       "temperature_2m_min_c": 24.8,
       "wind_speed_10m_max_kmh": 14.5
     }
@@ -57,8 +57,8 @@
     "value": {
       "precipitation_hours": 5.0,
       "precipitation_sum_mm": 1.2,
-      "temperature_2m_max_c": 34.2,
-      "temperature_2m_min_c": 24.6,
+      "temperature_2m_max_c": 34.3,
+      "temperature_2m_min_c": 24.8,
       "wind_speed_10m_max_kmh": 16.0
     }
   },
@@ -120,8 +120,8 @@
     "value": {
       "precipitation_hours": 5.0,
       "precipitation_sum_mm": 2.3,
-      "temperature_2m_max_c": 32.5,
-      "temperature_2m_min_c": 25.0,
+      "temperature_2m_max_c": 32.6,
+      "temperature_2m_min_c": 25.2,
       "wind_speed_10m_max_kmh": 14.1
     }
   },
@@ -163,7 +163,7 @@
       "precipitation_hours": 4.0,
       "precipitation_sum_mm": 4.2,
       "temperature_2m_max_c": 35.1,
-      "temperature_2m_min_c": 27.7,
+      "temperature_2m_min_c": 27.6,
       "wind_speed_10m_max_kmh": 13.2
     }
   },
@@ -183,8 +183,8 @@
     "value": {
       "precipitation_hours": 4.0,
       "precipitation_sum_mm": 0.6,
-      "temperature_2m_max_c": 32.9,
-      "temperature_2m_min_c": 28.0,
+      "temperature_2m_max_c": 33.1,
+      "temperature_2m_min_c": 28.2,
       "wind_speed_10m_max_kmh": 14.2
     }
   },
@@ -225,8 +225,8 @@
     "value": {
       "precipitation_hours": 11.0,
       "precipitation_sum_mm": 2.0,
-      "temperature_2m_max_c": 35.8,
-      "temperature_2m_min_c": 27.7,
+      "temperature_2m_max_c": 35.7,
+      "temperature_2m_min_c": 27.6,
       "wind_speed_10m_max_kmh": 13.9
     }
   },
@@ -246,8 +246,8 @@
     "value": {
       "precipitation_hours": 11.0,
       "precipitation_sum_mm": 3.4,
-      "temperature_2m_max_c": 33.4,
-      "temperature_2m_min_c": 28.6,
+      "temperature_2m_max_c": 33.5,
+      "temperature_2m_min_c": 28.7,
       "wind_speed_10m_max_kmh": 14.6
     }
   },
@@ -309,8 +309,8 @@
     "value": {
       "precipitation_hours": 11.0,
       "precipitation_sum_mm": 2.1,
-      "temperature_2m_max_c": 34.0,
-      "temperature_2m_min_c": 27.6,
+      "temperature_2m_max_c": 34.1,
+      "temperature_2m_min_c": 27.8,
       "wind_speed_10m_max_kmh": 14.8
     }
   },
@@ -352,7 +352,7 @@
       "precipitation_hours": 9.0,
       "precipitation_sum_mm": 2.6,
       "temperature_2m_max_c": 35.9,
-      "temperature_2m_min_c": 28.7,
+      "temperature_2m_min_c": 28.6,
       "wind_speed_10m_max_kmh": 13.9
     }
   },
@@ -372,8 +372,8 @@
     "value": {
       "precipitation_hours": 11.0,
       "precipitation_sum_mm": 2.1,
-      "temperature_2m_max_c": 33.8,
-      "temperature_2m_min_c": 29.5,
+      "temperature_2m_max_c": 33.9,
+      "temperature_2m_min_c": 29.6,
       "wind_speed_10m_max_kmh": 13.6
     }
   },
@@ -414,8 +414,8 @@
     "value": {
       "precipitation_hours": 8.0,
       "precipitation_sum_mm": 2.2,
-      "temperature_2m_max_c": 35.6,
-      "temperature_2m_min_c": 26.3,
+      "temperature_2m_max_c": 35.5,
+      "temperature_2m_min_c": 26.2,
       "wind_speed_10m_max_kmh": 16.5
     }
   },
@@ -435,8 +435,8 @@
     "value": {
       "precipitation_hours": 12.0,
       "precipitation_sum_mm": 4.5,
-      "temperature_2m_max_c": 33.7,
-      "temperature_2m_min_c": 26.6,
+      "temperature_2m_max_c": 33.8,
+      "temperature_2m_min_c": 26.8,
       "wind_speed_10m_max_kmh": 17.1
     }
   },
@@ -477,7 +477,7 @@
     "value": {
       "precipitation_hours": 19.0,
       "precipitation_sum_mm": 7.1,
-      "temperature_2m_max_c": 35.3,
+      "temperature_2m_max_c": 35.2,
       "temperature_2m_min_c": 26.3,
       "wind_speed_10m_max_kmh": 17.2
     }
@@ -498,8 +498,8 @@
     "value": {
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 6.1,
-      "temperature_2m_max_c": 33.5,
-      "temperature_2m_min_c": 27.9,
+      "temperature_2m_max_c": 33.6,
+      "temperature_2m_min_c": 28.1,
       "wind_speed_10m_max_kmh": 18.4
     }
   },
@@ -541,7 +541,7 @@
       "precipitation_hours": 19.0,
       "precipitation_sum_mm": 4.8,
       "temperature_2m_max_c": 35.2,
-      "temperature_2m_min_c": 26.3,
+      "temperature_2m_min_c": 26.2,
       "wind_speed_10m_max_kmh": 16.4
     }
   },
@@ -561,8 +561,8 @@
     "value": {
       "precipitation_hours": 19.0,
       "precipitation_sum_mm": 9.7,
-      "temperature_2m_max_c": 33.3,
-      "temperature_2m_min_c": 28.0,
+      "temperature_2m_max_c": 33.5,
+      "temperature_2m_min_c": 28.1,
       "wind_speed_10m_max_kmh": 17.8
     }
   },
@@ -603,8 +603,8 @@
     "value": {
       "precipitation_hours": 3.0,
       "precipitation_sum_mm": 0.4,
-      "temperature_2m_max_c": 35.4,
-      "temperature_2m_min_c": 29.2,
+      "temperature_2m_max_c": 35.3,
+      "temperature_2m_min_c": 29.1,
       "wind_speed_10m_max_kmh": 15.9
     }
   },
@@ -624,8 +624,8 @@
     "value": {
       "precipitation_hours": 11.0,
       "precipitation_sum_mm": 1.6,
-      "temperature_2m_max_c": 33.6,
-      "temperature_2m_min_c": 29.7,
+      "temperature_2m_max_c": 33.8,
+      "temperature_2m_min_c": 29.8,
       "wind_speed_10m_max_kmh": 17.6
     }
   },
@@ -666,7 +666,7 @@
     "value": {
       "precipitation_hours": 5.0,
       "precipitation_sum_mm": 0.6,
-      "temperature_2m_max_c": 35.8,
+      "temperature_2m_max_c": 35.7,
       "temperature_2m_min_c": 29.7,
       "wind_speed_10m_max_kmh": 16.1
     }
@@ -687,8 +687,8 @@
     "value": {
       "precipitation_hours": 7.0,
       "precipitation_sum_mm": 1.1,
-      "temperature_2m_max_c": 33.9,
-      "temperature_2m_min_c": 30.0,
+      "temperature_2m_max_c": 34.1,
+      "temperature_2m_min_c": 30.1,
       "wind_speed_10m_max_kmh": 17.6
     }
   },
@@ -729,8 +729,8 @@
     "value": {
       "precipitation_hours": 4.0,
       "precipitation_sum_mm": 0.4,
-      "temperature_2m_max_c": 35.3,
-      "temperature_2m_min_c": 29.4,
+      "temperature_2m_max_c": 35.2,
+      "temperature_2m_min_c": 29.3,
       "wind_speed_10m_max_kmh": 16.3
     }
   },
@@ -750,8 +750,8 @@
     "value": {
       "precipitation_hours": 10.0,
       "precipitation_sum_mm": 1.2,
-      "temperature_2m_max_c": 33.8,
-      "temperature_2m_min_c": 29.7,
+      "temperature_2m_max_c": 34.0,
+      "temperature_2m_min_c": 29.9,
       "wind_speed_10m_max_kmh": 19.7
     }
   },
@@ -793,7 +793,7 @@
       "precipitation_hours": 8.0,
       "precipitation_sum_mm": 4.6,
       "temperature_2m_max_c": 35.1,
-      "temperature_2m_min_c": 29.2,
+      "temperature_2m_min_c": 29.1,
       "wind_speed_10m_max_kmh": 17.4
     }
   },
@@ -813,8 +813,8 @@
     "value": {
       "precipitation_hours": 13.0,
       "precipitation_sum_mm": 2.8,
-      "temperature_2m_max_c": 33.6,
-      "temperature_2m_min_c": 29.4,
+      "temperature_2m_max_c": 33.8,
+      "temperature_2m_min_c": 29.5,
       "wind_speed_10m_max_kmh": 19.0
     }
   },
@@ -855,7 +855,7 @@
     "value": {
       "precipitation_hours": 7.0,
       "precipitation_sum_mm": 1.9,
-      "temperature_2m_max_c": 33.8,
+      "temperature_2m_max_c": 33.7,
       "temperature_2m_min_c": 28.9,
       "wind_speed_10m_max_kmh": 17.4
     }
@@ -876,8 +876,8 @@
     "value": {
       "precipitation_hours": 6.0,
       "precipitation_sum_mm": 2.3,
-      "temperature_2m_max_c": 32.3,
-      "temperature_2m_min_c": 29.3,
+      "temperature_2m_max_c": 32.5,
+      "temperature_2m_min_c": 29.4,
       "wind_speed_10m_max_kmh": 18.6
     }
   },
@@ -918,8 +918,8 @@
     "value": {
       "precipitation_hours": 3.0,
       "precipitation_sum_mm": 0.3,
-      "temperature_2m_max_c": 34.9,
-      "temperature_2m_min_c": 28.4,
+      "temperature_2m_max_c": 34.8,
+      "temperature_2m_min_c": 28.3,
       "wind_speed_10m_max_kmh": 15.0
     }
   },
@@ -939,8 +939,8 @@
     "value": {
       "precipitation_hours": 6.0,
       "precipitation_sum_mm": 0.9,
-      "temperature_2m_max_c": 33.2,
-      "temperature_2m_min_c": 28.8,
+      "temperature_2m_max_c": 33.3,
+      "temperature_2m_min_c": 29.0,
       "wind_speed_10m_max_kmh": 16.8
     }
   },
@@ -981,8 +981,8 @@
     "value": {
       "precipitation_hours": 4.0,
       "precipitation_sum_mm": 0.5,
-      "temperature_2m_max_c": 35.3,
-      "temperature_2m_min_c": 27.7,
+      "temperature_2m_max_c": 35.2,
+      "temperature_2m_min_c": 27.6,
       "wind_speed_10m_max_kmh": 17.7
     }
   },
@@ -1002,8 +1002,8 @@
     "value": {
       "precipitation_hours": 7.0,
       "precipitation_sum_mm": 0.7,
-      "temperature_2m_max_c": 33.5,
-      "temperature_2m_min_c": 29.0,
+      "temperature_2m_max_c": 33.6,
+      "temperature_2m_min_c": 29.2,
       "wind_speed_10m_max_kmh": 19.5
     }
   },
@@ -1065,8 +1065,8 @@
     "value": {
       "precipitation_hours": 5.0,
       "precipitation_sum_mm": 0.5,
-      "temperature_2m_max_c": 33.5,
-      "temperature_2m_min_c": 28.8,
+      "temperature_2m_max_c": 33.6,
+      "temperature_2m_min_c": 29.0,
       "wind_speed_10m_max_kmh": 15.5
     }
   },
@@ -1128,8 +1128,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 33.4,
-      "temperature_2m_min_c": 29.4,
+      "temperature_2m_max_c": 33.5,
+      "temperature_2m_min_c": 29.6,
       "wind_speed_10m_max_kmh": 16.5
     }
   },
@@ -1170,8 +1170,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 34.7,
-      "temperature_2m_min_c": 28.7,
+      "temperature_2m_max_c": 34.6,
+      "temperature_2m_min_c": 28.6,
       "wind_speed_10m_max_kmh": 13.8
     }
   },
@@ -1191,8 +1191,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 33.5,
-      "temperature_2m_min_c": 29.4,
+      "temperature_2m_max_c": 33.6,
+      "temperature_2m_min_c": 29.6,
       "wind_speed_10m_max_kmh": 14.3
     }
   },
@@ -1234,7 +1234,7 @@
       "precipitation_hours": 6.0,
       "precipitation_sum_mm": 0.6,
       "temperature_2m_max_c": 34.3,
-      "temperature_2m_min_c": 28.9,
+      "temperature_2m_min_c": 28.8,
       "wind_speed_10m_max_kmh": 12.4
     }
   },
@@ -1254,8 +1254,8 @@
     "value": {
       "precipitation_hours": 3.0,
       "precipitation_sum_mm": 0.5,
-      "temperature_2m_max_c": 32.8,
-      "temperature_2m_min_c": 29.4,
+      "temperature_2m_max_c": 33.0,
+      "temperature_2m_min_c": 29.6,
       "wind_speed_10m_max_kmh": 13.1
     }
   },
@@ -1296,8 +1296,8 @@
     "value": {
       "precipitation_hours": 16.0,
       "precipitation_sum_mm": 10.4,
-      "temperature_2m_max_c": 32.9,
-      "temperature_2m_min_c": 24.7,
+      "temperature_2m_max_c": 32.8,
+      "temperature_2m_min_c": 24.6,
       "wind_speed_10m_max_kmh": 11.6
     }
   },
@@ -1317,8 +1317,8 @@
     "value": {
       "precipitation_hours": 15.0,
       "precipitation_sum_mm": 12.4,
-      "temperature_2m_max_c": 31.8,
-      "temperature_2m_min_c": 25.4,
+      "temperature_2m_max_c": 31.9,
+      "temperature_2m_min_c": 25.5,
       "wind_speed_10m_max_kmh": 13.6
     }
   },
@@ -1360,7 +1360,7 @@
       "precipitation_hours": 22.0,
       "precipitation_sum_mm": 42.5,
       "temperature_2m_max_c": 26.9,
-      "temperature_2m_min_c": 25.3,
+      "temperature_2m_min_c": 25.2,
       "wind_speed_10m_max_kmh": 8.6
     }
   },
@@ -1380,8 +1380,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 51.6,
-      "temperature_2m_max_c": 27.6,
-      "temperature_2m_min_c": 25.6,
+      "temperature_2m_max_c": 27.7,
+      "temperature_2m_min_c": 25.7,
       "wind_speed_10m_max_kmh": 11.7
     }
   },
@@ -1422,8 +1422,8 @@
     "value": {
       "precipitation_hours": 17.0,
       "precipitation_sum_mm": 21.5,
-      "temperature_2m_max_c": 27.6,
-      "temperature_2m_min_c": 24.5,
+      "temperature_2m_max_c": 27.5,
+      "temperature_2m_min_c": 24.4,
       "wind_speed_10m_max_kmh": 8.5
     }
   },
@@ -1443,8 +1443,8 @@
     "value": {
       "precipitation_hours": 21.0,
       "precipitation_sum_mm": 29.0,
-      "temperature_2m_max_c": 27.7,
-      "temperature_2m_min_c": 24.9,
+      "temperature_2m_max_c": 27.9,
+      "temperature_2m_min_c": 25.0,
       "wind_speed_10m_max_kmh": 12.0
     }
   },
@@ -1485,7 +1485,7 @@
     "value": {
       "precipitation_hours": 16.0,
       "precipitation_sum_mm": 3.0,
-      "temperature_2m_max_c": 31.1,
+      "temperature_2m_max_c": 31.0,
       "temperature_2m_min_c": 25.1,
       "wind_speed_10m_max_kmh": 12.3
     }
@@ -1506,8 +1506,8 @@
     "value": {
       "precipitation_hours": 20.0,
       "precipitation_sum_mm": 6.7,
-      "temperature_2m_max_c": 29.7,
-      "temperature_2m_min_c": 25.8,
+      "temperature_2m_max_c": 29.9,
+      "temperature_2m_min_c": 26.0,
       "wind_speed_10m_max_kmh": 15.3
     }
   },
@@ -1548,7 +1548,7 @@
     "value": {
       "precipitation_hours": 11.0,
       "precipitation_sum_mm": 5.3,
-      "temperature_2m_max_c": 30.9,
+      "temperature_2m_max_c": 30.8,
       "temperature_2m_min_c": 25.4,
       "wind_speed_10m_max_kmh": 11.5
     }
@@ -1569,8 +1569,8 @@
     "value": {
       "precipitation_hours": 17.0,
       "precipitation_sum_mm": 5.8,
-      "temperature_2m_max_c": 30.3,
-      "temperature_2m_min_c": 26.1,
+      "temperature_2m_max_c": 30.4,
+      "temperature_2m_min_c": 26.3,
       "wind_speed_10m_max_kmh": 15.3
     }
   },
@@ -1611,8 +1611,8 @@
     "value": {
       "precipitation_hours": 9.0,
       "precipitation_sum_mm": 1.9,
-      "temperature_2m_max_c": 32.3,
-      "temperature_2m_min_c": 26.1,
+      "temperature_2m_max_c": 32.2,
+      "temperature_2m_min_c": 26.0,
       "wind_speed_10m_max_kmh": 10.9
     }
   },
@@ -1632,8 +1632,8 @@
     "value": {
       "precipitation_hours": 7.0,
       "precipitation_sum_mm": 0.8,
-      "temperature_2m_max_c": 31.1,
-      "temperature_2m_min_c": 26.9,
+      "temperature_2m_max_c": 31.2,
+      "temperature_2m_min_c": 27.0,
       "wind_speed_10m_max_kmh": 11.2
     }
   },
@@ -1674,7 +1674,7 @@
     "value": {
       "precipitation_hours": 13.0,
       "precipitation_sum_mm": 12.2,
-      "temperature_2m_max_c": 31.7,
+      "temperature_2m_max_c": 31.6,
       "temperature_2m_min_c": 25.1,
       "wind_speed_10m_max_kmh": 10.6
     }
@@ -1695,8 +1695,8 @@
     "value": {
       "precipitation_hours": 14.0,
       "precipitation_sum_mm": 11.5,
-      "temperature_2m_max_c": 30.7,
-      "temperature_2m_min_c": 25.5,
+      "temperature_2m_max_c": 30.8,
+      "temperature_2m_min_c": 25.7,
       "wind_speed_10m_max_kmh": 13.0
     }
   },
@@ -1737,8 +1737,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 19.8,
-      "temperature_2m_max_c": 28.2,
-      "temperature_2m_min_c": 25.2,
+      "temperature_2m_max_c": 28.1,
+      "temperature_2m_min_c": 25.1,
       "wind_speed_10m_max_kmh": 10.0
     }
   },
@@ -1758,8 +1758,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 26.4,
-      "temperature_2m_max_c": 28.4,
-      "temperature_2m_min_c": 25.6,
+      "temperature_2m_max_c": 28.5,
+      "temperature_2m_min_c": 25.8,
       "wind_speed_10m_max_kmh": 12.4
     }
   },
@@ -1800,8 +1800,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 45.8,
-      "temperature_2m_max_c": 28.5,
-      "temperature_2m_min_c": 24.9,
+      "temperature_2m_max_c": 28.4,
+      "temperature_2m_min_c": 24.8,
       "wind_speed_10m_max_kmh": 12.2
     }
   },
@@ -1821,8 +1821,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 57.5,
-      "temperature_2m_max_c": 28.7,
-      "temperature_2m_min_c": 25.0,
+      "temperature_2m_max_c": 28.9,
+      "temperature_2m_min_c": 25.2,
       "wind_speed_10m_max_kmh": 20.7
     }
   },
@@ -1863,8 +1863,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 76.2,
-      "temperature_2m_max_c": 27.1,
-      "temperature_2m_min_c": 24.7,
+      "temperature_2m_max_c": 27.0,
+      "temperature_2m_min_c": 24.6,
       "wind_speed_10m_max_kmh": 14.3
     }
   },
@@ -1884,8 +1884,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 86.6,
-      "temperature_2m_max_c": 27.3,
-      "temperature_2m_min_c": 25.0,
+      "temperature_2m_max_c": 27.4,
+      "temperature_2m_min_c": 25.1,
       "wind_speed_10m_max_kmh": 21.4
     }
   },
@@ -1926,7 +1926,7 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 45.7,
-      "temperature_2m_max_c": 27.3,
+      "temperature_2m_max_c": 27.2,
       "temperature_2m_min_c": 24.6,
       "wind_speed_10m_max_kmh": 14.6
     }
@@ -1947,8 +1947,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 55.7,
-      "temperature_2m_max_c": 27.6,
-      "temperature_2m_min_c": 25.3,
+      "temperature_2m_max_c": 27.7,
+      "temperature_2m_min_c": 25.4,
       "wind_speed_10m_max_kmh": 19.8
     }
   },
@@ -2010,8 +2010,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 51.8,
-      "temperature_2m_max_c": 27.3,
-      "temperature_2m_min_c": 25.1,
+      "temperature_2m_max_c": 27.5,
+      "temperature_2m_min_c": 25.3,
       "wind_speed_10m_max_kmh": 18.8
     }
   },
@@ -2052,8 +2052,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 63.1,
-      "temperature_2m_max_c": 26.3,
-      "temperature_2m_min_c": 25.0,
+      "temperature_2m_max_c": 26.2,
+      "temperature_2m_min_c": 24.9,
       "wind_speed_10m_max_kmh": 15.0
     }
   },
@@ -2073,8 +2073,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 78.1,
-      "temperature_2m_max_c": 27.3,
-      "temperature_2m_min_c": 25.8,
+      "temperature_2m_max_c": 27.4,
+      "temperature_2m_min_c": 25.9,
       "wind_speed_10m_max_kmh": 19.1
     }
   },
@@ -2115,8 +2115,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 108.3,
-      "temperature_2m_max_c": 26.5,
-      "temperature_2m_min_c": 25.2,
+      "temperature_2m_max_c": 26.4,
+      "temperature_2m_min_c": 25.1,
       "wind_speed_10m_max_kmh": 20.5
     }
   },
@@ -2136,8 +2136,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 136.9,
-      "temperature_2m_max_c": 27.0,
-      "temperature_2m_min_c": 25.8,
+      "temperature_2m_max_c": 27.1,
+      "temperature_2m_min_c": 26.0,
       "wind_speed_10m_max_kmh": 30.3
     }
   },
@@ -2178,8 +2178,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 138.9,
-      "temperature_2m_max_c": 26.7,
-      "temperature_2m_min_c": 25.6,
+      "temperature_2m_max_c": 26.6,
+      "temperature_2m_min_c": 25.5,
       "wind_speed_10m_max_kmh": 25.0
     }
   },
@@ -2199,8 +2199,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 131.8,
-      "temperature_2m_max_c": 27.6,
-      "temperature_2m_min_c": 26.3,
+      "temperature_2m_max_c": 27.8,
+      "temperature_2m_min_c": 26.5,
       "wind_speed_10m_max_kmh": 34.6
     }
   },
@@ -2241,7 +2241,7 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 51.0,
-      "temperature_2m_max_c": 28.1,
+      "temperature_2m_max_c": 28.0,
       "temperature_2m_min_c": 25.2,
       "wind_speed_10m_max_kmh": 21.2
     }
@@ -2262,8 +2262,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 55.4,
-      "temperature_2m_max_c": 28.2,
-      "temperature_2m_min_c": 25.6,
+      "temperature_2m_max_c": 28.3,
+      "temperature_2m_min_c": 25.7,
       "wind_speed_10m_max_kmh": 26.5
     }
   },
@@ -2304,8 +2304,8 @@
     "value": {
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 25.8,
-      "temperature_2m_max_c": 29.4,
-      "temperature_2m_min_c": 25.5,
+      "temperature_2m_max_c": 29.3,
+      "temperature_2m_min_c": 25.4,
       "wind_speed_10m_max_kmh": 20.2
     }
   },
@@ -2325,8 +2325,8 @@
     "value": {
       "precipitation_hours": 21.0,
       "precipitation_sum_mm": 25.9,
-      "temperature_2m_max_c": 29.2,
-      "temperature_2m_min_c": 26.2,
+      "temperature_2m_max_c": 29.3,
+      "temperature_2m_min_c": 26.3,
       "wind_speed_10m_max_kmh": 27.8
     }
   },
@@ -2368,7 +2368,7 @@
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 5.9,
       "temperature_2m_max_c": 29.3,
-      "temperature_2m_min_c": 26.3,
+      "temperature_2m_min_c": 26.2,
       "wind_speed_10m_max_kmh": 15.9
     }
   },
@@ -2388,8 +2388,8 @@
     "value": {
       "precipitation_hours": 19.0,
       "precipitation_sum_mm": 4.0,
-      "temperature_2m_max_c": 29.2,
-      "temperature_2m_min_c": 26.8,
+      "temperature_2m_max_c": 29.3,
+      "temperature_2m_min_c": 26.9,
       "wind_speed_10m_max_kmh": 20.7
     }
   },
@@ -2430,7 +2430,7 @@
     "value": {
       "precipitation_hours": 21.0,
       "precipitation_sum_mm": 5.2,
-      "temperature_2m_max_c": 31.0,
+      "temperature_2m_max_c": 30.9,
       "temperature_2m_min_c": 25.7,
       "wind_speed_10m_max_kmh": 15.4
     }
@@ -2451,8 +2451,8 @@
     "value": {
       "precipitation_hours": 18.0,
       "precipitation_sum_mm": 3.2,
-      "temperature_2m_max_c": 30.2,
-      "temperature_2m_min_c": 26.7,
+      "temperature_2m_max_c": 30.3,
+      "temperature_2m_min_c": 26.8,
       "wind_speed_10m_max_kmh": 18.0
     }
   },
@@ -2493,8 +2493,8 @@
     "value": {
       "precipitation_hours": 15.0,
       "precipitation_sum_mm": 4.9,
-      "temperature_2m_max_c": 30.4,
-      "temperature_2m_min_c": 26.6,
+      "temperature_2m_max_c": 30.3,
+      "temperature_2m_min_c": 26.5,
       "wind_speed_10m_max_kmh": 18.8
     }
   },
@@ -2514,8 +2514,8 @@
     "value": {
       "precipitation_hours": 13.0,
       "precipitation_sum_mm": 7.6,
-      "temperature_2m_max_c": 29.7,
-      "temperature_2m_min_c": 27.2,
+      "temperature_2m_max_c": 29.8,
+      "temperature_2m_min_c": 27.3,
       "wind_speed_10m_max_kmh": 21.5
     }
   },
@@ -2556,7 +2556,7 @@
     "value": {
       "precipitation_hours": 13.0,
       "precipitation_sum_mm": 2.5,
-      "temperature_2m_max_c": 31.0,
+      "temperature_2m_max_c": 30.9,
       "temperature_2m_min_c": 26.6,
       "wind_speed_10m_max_kmh": 20.9
     }
@@ -2577,8 +2577,8 @@
     "value": {
       "precipitation_hours": 16.0,
       "precipitation_sum_mm": 7.6,
-      "temperature_2m_max_c": 30.0,
-      "temperature_2m_min_c": 27.4,
+      "temperature_2m_max_c": 30.1,
+      "temperature_2m_min_c": 27.6,
       "wind_speed_10m_max_kmh": 23.2
     }
   },
@@ -2619,8 +2619,8 @@
     "value": {
       "precipitation_hours": 5.0,
       "precipitation_sum_mm": 0.6,
-      "temperature_2m_max_c": 30.9,
-      "temperature_2m_min_c": 26.9,
+      "temperature_2m_max_c": 30.8,
+      "temperature_2m_min_c": 26.8,
       "wind_speed_10m_max_kmh": 18.0
     }
   },
@@ -2640,8 +2640,8 @@
     "value": {
       "precipitation_hours": 6.0,
       "precipitation_sum_mm": 0.9,
-      "temperature_2m_max_c": 30.2,
-      "temperature_2m_min_c": 27.6,
+      "temperature_2m_max_c": 30.3,
+      "temperature_2m_min_c": 27.7,
       "wind_speed_10m_max_kmh": 20.3
     }
   },
@@ -2682,7 +2682,7 @@
     "value": {
       "precipitation_hours": 11.0,
       "precipitation_sum_mm": 2.4,
-      "temperature_2m_max_c": 30.9,
+      "temperature_2m_max_c": 30.8,
       "temperature_2m_min_c": 26.3,
       "wind_speed_10m_max_kmh": 13.8
     }
@@ -2703,8 +2703,8 @@
     "value": {
       "precipitation_hours": 7.0,
       "precipitation_sum_mm": 1.3,
-      "temperature_2m_max_c": 30.1,
-      "temperature_2m_min_c": 27.3,
+      "temperature_2m_max_c": 30.3,
+      "temperature_2m_min_c": 27.4,
       "wind_speed_10m_max_kmh": 16.1
     }
   },
@@ -2766,8 +2766,8 @@
     "value": {
       "precipitation_hours": 17.0,
       "precipitation_sum_mm": 15.9,
-      "temperature_2m_max_c": 29.4,
-      "temperature_2m_min_c": 23.5,
+      "temperature_2m_max_c": 29.5,
+      "temperature_2m_min_c": 23.7,
       "wind_speed_10m_max_kmh": 19.6
     }
   },
@@ -2809,7 +2809,7 @@
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 6.6,
       "temperature_2m_max_c": 29.7,
-      "temperature_2m_min_c": 24.9,
+      "temperature_2m_min_c": 24.8,
       "wind_speed_10m_max_kmh": 11.1
     }
   },
@@ -2829,8 +2829,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 8.7,
-      "temperature_2m_max_c": 29.6,
-      "temperature_2m_min_c": 25.8,
+      "temperature_2m_max_c": 29.7,
+      "temperature_2m_min_c": 26.0,
       "wind_speed_10m_max_kmh": 12.5
     }
   },
@@ -2871,7 +2871,7 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 20.7,
-      "temperature_2m_max_c": 30.4,
+      "temperature_2m_max_c": 30.3,
       "temperature_2m_min_c": 24.5,
       "wind_speed_10m_max_kmh": 10.5
     }
@@ -2892,8 +2892,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 16.4,
-      "temperature_2m_max_c": 30.3,
-      "temperature_2m_min_c": 24.8,
+      "temperature_2m_max_c": 30.5,
+      "temperature_2m_min_c": 24.9,
       "wind_speed_10m_max_kmh": 16.9
     }
   },
@@ -2934,7 +2934,7 @@
     "value": {
       "precipitation_hours": 22.0,
       "precipitation_sum_mm": 18.3,
-      "temperature_2m_max_c": 30.9,
+      "temperature_2m_max_c": 30.8,
       "temperature_2m_min_c": 24.3,
       "wind_speed_10m_max_kmh": 17.7
     }
@@ -2955,8 +2955,8 @@
     "value": {
       "precipitation_hours": 22.0,
       "precipitation_sum_mm": 16.2,
-      "temperature_2m_max_c": 30.6,
-      "temperature_2m_min_c": 25.8,
+      "temperature_2m_max_c": 30.7,
+      "temperature_2m_min_c": 26.0,
       "wind_speed_10m_max_kmh": 21.8
     }
   },
@@ -2997,7 +2997,7 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 34.5,
-      "temperature_2m_max_c": 28.5,
+      "temperature_2m_max_c": 28.4,
       "temperature_2m_min_c": 24.6,
       "wind_speed_10m_max_kmh": 13.9
     }
@@ -3018,8 +3018,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 33.1,
-      "temperature_2m_max_c": 28.6,
-      "temperature_2m_min_c": 25.1,
+      "temperature_2m_max_c": 28.8,
+      "temperature_2m_min_c": 25.2,
       "wind_speed_10m_max_kmh": 18.1
     }
   },
@@ -3081,8 +3081,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 52.9,
-      "temperature_2m_max_c": 28.9,
-      "temperature_2m_min_c": 25.3,
+      "temperature_2m_max_c": 29.1,
+      "temperature_2m_min_c": 25.4,
       "wind_speed_10m_max_kmh": 24.0
     }
   },
@@ -3123,8 +3123,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 25.6,
-      "temperature_2m_max_c": 28.8,
-      "temperature_2m_min_c": 24.1,
+      "temperature_2m_max_c": 28.7,
+      "temperature_2m_min_c": 24.0,
       "wind_speed_10m_max_kmh": 17.2
     }
   },
@@ -3144,8 +3144,8 @@
     "value": {
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 25.2,
-      "temperature_2m_max_c": 29.2,
-      "temperature_2m_min_c": 24.7,
+      "temperature_2m_max_c": 29.4,
+      "temperature_2m_min_c": 24.9,
       "wind_speed_10m_max_kmh": 23.7
     }
   },
@@ -3186,8 +3186,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 81.8,
-      "temperature_2m_max_c": 26.7,
-      "temperature_2m_min_c": 24.6,
+      "temperature_2m_max_c": 26.6,
+      "temperature_2m_min_c": 24.5,
       "wind_speed_10m_max_kmh": 23.2
     }
   },
@@ -3207,8 +3207,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 71.0,
-      "temperature_2m_max_c": 27.9,
-      "temperature_2m_min_c": 25.6,
+      "temperature_2m_max_c": 28.0,
+      "temperature_2m_min_c": 25.7,
       "wind_speed_10m_max_kmh": 34.0
     }
   },
@@ -3249,7 +3249,7 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 117.7,
-      "temperature_2m_max_c": 27.0,
+      "temperature_2m_max_c": 26.9,
       "temperature_2m_min_c": 24.7,
       "wind_speed_10m_max_kmh": 22.3
     }
@@ -3270,8 +3270,8 @@
     "value": {
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 107.0,
-      "temperature_2m_max_c": 28.1,
-      "temperature_2m_min_c": 25.7,
+      "temperature_2m_max_c": 28.2,
+      "temperature_2m_min_c": 25.8,
       "wind_speed_10m_max_kmh": 33.5
     }
   },
@@ -3333,8 +3333,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 46.0,
-      "temperature_2m_max_c": 28.6,
-      "temperature_2m_min_c": 24.9,
+      "temperature_2m_max_c": 28.7,
+      "temperature_2m_min_c": 25.1,
       "wind_speed_10m_max_kmh": 30.1
     }
   },
@@ -3396,8 +3396,8 @@
     "value": {
       "precipitation_hours": 20.0,
       "precipitation_sum_mm": 20.6,
-      "temperature_2m_max_c": 29.6,
-      "temperature_2m_min_c": 25.4,
+      "temperature_2m_max_c": 29.8,
+      "temperature_2m_min_c": 25.5,
       "wind_speed_10m_max_kmh": 24.3
     }
   },
@@ -3438,7 +3438,7 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 37.6,
-      "temperature_2m_max_c": 29.0,
+      "temperature_2m_max_c": 28.9,
       "temperature_2m_min_c": 24.1,
       "wind_speed_10m_max_kmh": 11.7
     }
@@ -3459,8 +3459,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 32.1,
-      "temperature_2m_max_c": 29.1,
-      "temperature_2m_min_c": 25.2,
+      "temperature_2m_max_c": 29.2,
+      "temperature_2m_min_c": 25.4,
       "wind_speed_10m_max_kmh": 17.2
     }
   },
@@ -3501,8 +3501,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 39.0,
-      "temperature_2m_max_c": 29.9,
-      "temperature_2m_min_c": 24.6,
+      "temperature_2m_max_c": 29.8,
+      "temperature_2m_min_c": 24.5,
       "wind_speed_10m_max_kmh": 15.7
     }
   },
@@ -3522,8 +3522,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 42.9,
-      "temperature_2m_max_c": 29.0,
-      "temperature_2m_min_c": 25.8,
+      "temperature_2m_max_c": 29.1,
+      "temperature_2m_min_c": 25.9,
       "wind_speed_10m_max_kmh": 18.2
     }
   },
@@ -3564,8 +3564,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 13.7,
-      "temperature_2m_max_c": 30.2,
-      "temperature_2m_min_c": 25.0,
+      "temperature_2m_max_c": 30.1,
+      "temperature_2m_min_c": 24.9,
       "wind_speed_10m_max_kmh": 17.8
     }
   },
@@ -3585,8 +3585,8 @@
     "value": {
       "precipitation_hours": 21.0,
       "precipitation_sum_mm": 9.2,
-      "temperature_2m_max_c": 29.6,
-      "temperature_2m_min_c": 25.7,
+      "temperature_2m_max_c": 29.7,
+      "temperature_2m_min_c": 25.9,
       "wind_speed_10m_max_kmh": 21.9
     }
   },
@@ -3627,7 +3627,7 @@
     "value": {
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 12.0,
-      "temperature_2m_max_c": 29.8,
+      "temperature_2m_max_c": 29.7,
       "temperature_2m_min_c": 25.6,
       "wind_speed_10m_max_kmh": 21.2
     }
@@ -3648,8 +3648,8 @@
     "value": {
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 12.1,
-      "temperature_2m_max_c": 29.5,
-      "temperature_2m_min_c": 26.5,
+      "temperature_2m_max_c": 29.6,
+      "temperature_2m_min_c": 26.6,
       "wind_speed_10m_max_kmh": 25.1
     }
   },
@@ -3690,8 +3690,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 9.4,
-      "temperature_2m_max_c": 28.4,
-      "temperature_2m_min_c": 25.8,
+      "temperature_2m_max_c": 28.3,
+      "temperature_2m_min_c": 25.7,
       "wind_speed_10m_max_kmh": 14.4
     }
   },
@@ -3711,8 +3711,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 9.8,
-      "temperature_2m_max_c": 28.2,
-      "temperature_2m_min_c": 26.3,
+      "temperature_2m_max_c": 28.3,
+      "temperature_2m_min_c": 26.5,
       "wind_speed_10m_max_kmh": 20.2
     }
   },
@@ -3754,7 +3754,7 @@
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 15.2,
       "temperature_2m_max_c": 27.8,
-      "temperature_2m_min_c": 26.0,
+      "temperature_2m_min_c": 25.9,
       "wind_speed_10m_max_kmh": 17.0
     }
   },
@@ -3774,8 +3774,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 14.7,
-      "temperature_2m_max_c": 28.4,
-      "temperature_2m_min_c": 26.7,
+      "temperature_2m_max_c": 28.6,
+      "temperature_2m_min_c": 26.9,
       "wind_speed_10m_max_kmh": 23.7
     }
   },
@@ -3816,8 +3816,8 @@
     "value": {
       "precipitation_hours": 22.0,
       "precipitation_sum_mm": 11.0,
-      "temperature_2m_max_c": 28.9,
-      "temperature_2m_min_c": 25.8,
+      "temperature_2m_max_c": 28.8,
+      "temperature_2m_min_c": 25.7,
       "wind_speed_10m_max_kmh": 19.7
     }
   },
@@ -3837,8 +3837,8 @@
     "value": {
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 9.0,
-      "temperature_2m_max_c": 28.9,
-      "temperature_2m_min_c": 26.6,
+      "temperature_2m_max_c": 29.1,
+      "temperature_2m_min_c": 26.7,
       "wind_speed_10m_max_kmh": 25.3
     }
   },
@@ -3879,7 +3879,7 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 28.5,
-      "temperature_2m_max_c": 28.8,
+      "temperature_2m_max_c": 28.7,
       "temperature_2m_min_c": 24.8,
       "wind_speed_10m_max_kmh": 16.1
     }
@@ -3900,8 +3900,8 @@
     "value": {
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 25.3,
-      "temperature_2m_max_c": 29.2,
-      "temperature_2m_min_c": 26.3,
+      "temperature_2m_max_c": 29.4,
+      "temperature_2m_min_c": 26.4,
       "wind_speed_10m_max_kmh": 22.1
     }
   },
@@ -3943,7 +3943,7 @@
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 18.5,
       "temperature_2m_max_c": 29.9,
-      "temperature_2m_min_c": 25.0,
+      "temperature_2m_min_c": 24.9,
       "wind_speed_10m_max_kmh": 16.8
     }
   },
@@ -3963,8 +3963,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 18.7,
-      "temperature_2m_max_c": 29.5,
-      "temperature_2m_min_c": 25.9,
+      "temperature_2m_max_c": 29.6,
+      "temperature_2m_min_c": 26.0,
       "wind_speed_10m_max_kmh": 19.3
     }
   },
@@ -4005,7 +4005,7 @@
     "value": {
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 13.3,
-      "temperature_2m_max_c": 29.9,
+      "temperature_2m_max_c": 29.8,
       "temperature_2m_min_c": 24.4,
       "wind_speed_10m_max_kmh": 16.2
     }
@@ -4026,8 +4026,8 @@
     "value": {
       "precipitation_hours": 22.0,
       "precipitation_sum_mm": 13.8,
-      "temperature_2m_max_c": 29.4,
-      "temperature_2m_min_c": 25.6,
+      "temperature_2m_max_c": 29.5,
+      "temperature_2m_min_c": 25.7,
       "wind_speed_10m_max_kmh": 18.8
     }
   },
@@ -4068,7 +4068,7 @@
     "value": {
       "precipitation_hours": 22.0,
       "precipitation_sum_mm": 8.3,
-      "temperature_2m_max_c": 29.0,
+      "temperature_2m_max_c": 28.9,
       "temperature_2m_min_c": 25.0,
       "wind_speed_10m_max_kmh": 15.4
     }
@@ -4089,8 +4089,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 15.1,
-      "temperature_2m_max_c": 28.3,
-      "temperature_2m_min_c": 25.3,
+      "temperature_2m_max_c": 28.4,
+      "temperature_2m_min_c": 25.5,
       "wind_speed_10m_max_kmh": 17.5
     }
   },
@@ -4152,8 +4152,8 @@
     "value": {
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 10.4,
-      "temperature_2m_max_c": 29.3,
-      "temperature_2m_min_c": 26.0,
+      "temperature_2m_max_c": 29.4,
+      "temperature_2m_min_c": 26.1,
       "wind_speed_10m_max_kmh": 20.2
     }
   },
@@ -4194,7 +4194,7 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 5.9,
-      "temperature_2m_max_c": 30.1,
+      "temperature_2m_max_c": 30.0,
       "temperature_2m_min_c": 25.7,
       "wind_speed_10m_max_kmh": 18.1
     }
@@ -4215,8 +4215,8 @@
     "value": {
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 7.2,
-      "temperature_2m_max_c": 29.7,
-      "temperature_2m_min_c": 26.7,
+      "temperature_2m_max_c": 29.8,
+      "temperature_2m_min_c": 26.9,
       "wind_speed_10m_max_kmh": 21.2
     }
   },
@@ -4257,8 +4257,8 @@
     "value": {
       "precipitation_hours": 21.0,
       "precipitation_sum_mm": 8.2,
-      "temperature_2m_max_c": 30.3,
-      "temperature_2m_min_c": 25.2,
+      "temperature_2m_max_c": 30.2,
+      "temperature_2m_min_c": 25.1,
       "wind_speed_10m_max_kmh": 16.1
     }
   },
@@ -4278,8 +4278,8 @@
     "value": {
       "precipitation_hours": 22.0,
       "precipitation_sum_mm": 5.8,
-      "temperature_2m_max_c": 29.2,
-      "temperature_2m_min_c": 26.1,
+      "temperature_2m_max_c": 29.3,
+      "temperature_2m_min_c": 26.3,
       "wind_speed_10m_max_kmh": 18.5
     }
   },
@@ -4320,8 +4320,8 @@
     "value": {
       "precipitation_hours": 20.0,
       "precipitation_sum_mm": 8.1,
-      "temperature_2m_max_c": 29.7,
-      "temperature_2m_min_c": 25.4,
+      "temperature_2m_max_c": 29.6,
+      "temperature_2m_min_c": 25.3,
       "wind_speed_10m_max_kmh": 14.6
     }
   },
@@ -4341,8 +4341,8 @@
     "value": {
       "precipitation_hours": 19.0,
       "precipitation_sum_mm": 5.8,
-      "temperature_2m_max_c": 29.7,
-      "temperature_2m_min_c": 26.4,
+      "temperature_2m_max_c": 29.8,
+      "temperature_2m_min_c": 26.6,
       "wind_speed_10m_max_kmh": 17.7
     }
   },
@@ -4383,8 +4383,8 @@
     "value": {
       "precipitation_hours": 21.0,
       "precipitation_sum_mm": 7.1,
-      "temperature_2m_max_c": 29.6,
-      "temperature_2m_min_c": 24.5,
+      "temperature_2m_max_c": 29.5,
+      "temperature_2m_min_c": 24.4,
       "wind_speed_10m_max_kmh": 16.3
     }
   },
@@ -4404,8 +4404,8 @@
     "value": {
       "precipitation_hours": 21.0,
       "precipitation_sum_mm": 8.1,
-      "temperature_2m_max_c": 29.4,
-      "temperature_2m_min_c": 25.5,
+      "temperature_2m_max_c": 29.5,
+      "temperature_2m_min_c": 25.6,
       "wind_speed_10m_max_kmh": 19.0
     }
   },
@@ -4446,8 +4446,8 @@
     "value": {
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 23.8,
-      "temperature_2m_max_c": 26.7,
-      "temperature_2m_min_c": 24.8,
+      "temperature_2m_max_c": 26.6,
+      "temperature_2m_min_c": 24.7,
       "wind_speed_10m_max_kmh": 13.7
     }
   },
@@ -4467,8 +4467,8 @@
     "value": {
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 30.6,
-      "temperature_2m_max_c": 27.1,
-      "temperature_2m_min_c": 25.4,
+      "temperature_2m_max_c": 27.3,
+      "temperature_2m_min_c": 25.5,
       "wind_speed_10m_max_kmh": 18.7
     }
   },
@@ -4509,7 +4509,7 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 19.1,
-      "temperature_2m_max_c": 28.6,
+      "temperature_2m_max_c": 28.5,
       "temperature_2m_min_c": 24.7,
       "wind_speed_10m_max_kmh": 12.9
     }
@@ -4530,8 +4530,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 12.0,
-      "temperature_2m_max_c": 28.5,
-      "temperature_2m_min_c": 24.8,
+      "temperature_2m_max_c": 28.6,
+      "temperature_2m_min_c": 24.9,
       "wind_speed_10m_max_kmh": 17.6
     }
   },
@@ -4572,8 +4572,8 @@
     "value": {
       "precipitation_hours": 21.0,
       "precipitation_sum_mm": 10.0,
-      "temperature_2m_max_c": 28.7,
-      "temperature_2m_min_c": 24.9,
+      "temperature_2m_max_c": 28.6,
+      "temperature_2m_min_c": 24.8,
       "wind_speed_10m_max_kmh": 14.2
     }
   },
@@ -4593,8 +4593,8 @@
     "value": {
       "precipitation_hours": 19.0,
       "precipitation_sum_mm": 12.6,
-      "temperature_2m_max_c": 28.3,
-      "temperature_2m_min_c": 25.5,
+      "temperature_2m_max_c": 28.5,
+      "temperature_2m_min_c": 25.6,
       "wind_speed_10m_max_kmh": 17.8
     }
   },
@@ -4656,8 +4656,8 @@
     "value": {
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 8.5,
-      "temperature_2m_max_c": 29.0,
-      "temperature_2m_min_c": 25.3,
+      "temperature_2m_max_c": 29.2,
+      "temperature_2m_min_c": 25.5,
       "wind_speed_10m_max_kmh": 18.2
     }
   },
@@ -4699,7 +4699,7 @@
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 21.8,
       "temperature_2m_max_c": 28.9,
-      "temperature_2m_min_c": 24.0,
+      "temperature_2m_min_c": 23.9,
       "wind_speed_10m_max_kmh": 12.1
     }
   },
@@ -4719,8 +4719,8 @@
     "value": {
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 13.5,
-      "temperature_2m_max_c": 28.4,
-      "temperature_2m_min_c": 24.7,
+      "temperature_2m_max_c": 28.6,
+      "temperature_2m_min_c": 24.8,
       "wind_speed_10m_max_kmh": 16.2
     }
   },
@@ -4762,7 +4762,7 @@
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 12.3,
       "temperature_2m_max_c": 30.4,
-      "temperature_2m_min_c": 24.0,
+      "temperature_2m_min_c": 23.9,
       "wind_speed_10m_max_kmh": 15.8
     }
   },
@@ -4782,8 +4782,8 @@
     "value": {
       "precipitation_hours": 22.0,
       "precipitation_sum_mm": 11.3,
-      "temperature_2m_max_c": 29.7,
-      "temperature_2m_min_c": 25.5,
+      "temperature_2m_max_c": 29.8,
+      "temperature_2m_min_c": 25.6,
       "wind_speed_10m_max_kmh": 18.7
     }
   },
@@ -4824,7 +4824,7 @@
     "value": {
       "precipitation_hours": 22.0,
       "precipitation_sum_mm": 12.2,
-      "temperature_2m_max_c": 29.5,
+      "temperature_2m_max_c": 29.4,
       "temperature_2m_min_c": 24.1,
       "wind_speed_10m_max_kmh": 14.3
     }
@@ -4845,8 +4845,8 @@
     "value": {
       "precipitation_hours": 22.0,
       "precipitation_sum_mm": 11.4,
-      "temperature_2m_max_c": 29.4,
-      "temperature_2m_min_c": 25.5,
+      "temperature_2m_max_c": 29.5,
+      "temperature_2m_min_c": 25.6,
       "wind_speed_10m_max_kmh": 18.6
     }
   },
@@ -4888,7 +4888,7 @@
       "precipitation_hours": 22.0,
       "precipitation_sum_mm": 9.0,
       "temperature_2m_max_c": 29.7,
-      "temperature_2m_min_c": 25.2,
+      "temperature_2m_min_c": 25.1,
       "wind_speed_10m_max_kmh": 17.5
     }
   },
@@ -4908,8 +4908,8 @@
     "value": {
       "precipitation_hours": 22.0,
       "precipitation_sum_mm": 9.6,
-      "temperature_2m_max_c": 29.2,
-      "temperature_2m_min_c": 25.8,
+      "temperature_2m_max_c": 29.3,
+      "temperature_2m_min_c": 25.9,
       "wind_speed_10m_max_kmh": 20.6
     }
   },
@@ -4950,7 +4950,7 @@
     "value": {
       "precipitation_hours": 17.0,
       "precipitation_sum_mm": 5.4,
-      "temperature_2m_max_c": 29.6,
+      "temperature_2m_max_c": 29.5,
       "temperature_2m_min_c": 25.3,
       "wind_speed_10m_max_kmh": 16.7
     }
@@ -4971,8 +4971,8 @@
     "value": {
       "precipitation_hours": 17.0,
       "precipitation_sum_mm": 5.0,
-      "temperature_2m_max_c": 29.1,
-      "temperature_2m_min_c": 25.9,
+      "temperature_2m_max_c": 29.3,
+      "temperature_2m_min_c": 26.1,
       "wind_speed_10m_max_kmh": 18.1
     }
   },
@@ -5014,7 +5014,7 @@
       "precipitation_hours": 15.0,
       "precipitation_sum_mm": 4.6,
       "temperature_2m_max_c": 30.3,
-      "temperature_2m_min_c": 25.5,
+      "temperature_2m_min_c": 25.4,
       "wind_speed_10m_max_kmh": 14.4
     }
   },
@@ -5034,8 +5034,8 @@
     "value": {
       "precipitation_hours": 14.0,
       "precipitation_sum_mm": 2.1,
-      "temperature_2m_max_c": 29.7,
-      "temperature_2m_min_c": 25.9,
+      "temperature_2m_max_c": 29.9,
+      "temperature_2m_min_c": 26.0,
       "wind_speed_10m_max_kmh": 16.4
     }
   },
@@ -5076,7 +5076,7 @@
     "value": {
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 8.1,
-      "temperature_2m_max_c": 29.6,
+      "temperature_2m_max_c": 29.5,
       "temperature_2m_min_c": 24.2,
       "wind_speed_10m_max_kmh": 17.3
     }
@@ -5097,8 +5097,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 9.9,
-      "temperature_2m_max_c": 28.9,
-      "temperature_2m_min_c": 25.4,
+      "temperature_2m_max_c": 29.0,
+      "temperature_2m_min_c": 25.5,
       "wind_speed_10m_max_kmh": 19.6
     }
   },
@@ -5139,8 +5139,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 14.4,
-      "temperature_2m_max_c": 28.9,
-      "temperature_2m_min_c": 23.8,
+      "temperature_2m_max_c": 28.8,
+      "temperature_2m_min_c": 23.7,
       "wind_speed_10m_max_kmh": 16.2
     }
   },
@@ -5160,8 +5160,8 @@
     "value": {
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 16.7,
-      "temperature_2m_max_c": 29.1,
-      "temperature_2m_min_c": 24.7,
+      "temperature_2m_max_c": 29.3,
+      "temperature_2m_min_c": 24.8,
       "wind_speed_10m_max_kmh": 20.0
     }
   },
@@ -5203,7 +5203,7 @@
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 8.3,
       "temperature_2m_max_c": 29.7,
-      "temperature_2m_min_c": 25.0,
+      "temperature_2m_min_c": 24.9,
       "wind_speed_10m_max_kmh": 15.1
     }
   },
@@ -5223,8 +5223,8 @@
     "value": {
       "precipitation_hours": 21.0,
       "precipitation_sum_mm": 6.3,
-      "temperature_2m_max_c": 29.3,
-      "temperature_2m_min_c": 25.9,
+      "temperature_2m_max_c": 29.4,
+      "temperature_2m_min_c": 26.0,
       "wind_speed_10m_max_kmh": 17.0
     }
   },
@@ -5286,8 +5286,8 @@
     "value": {
       "precipitation_hours": 22.0,
       "precipitation_sum_mm": 4.4,
-      "temperature_2m_max_c": 29.0,
-      "temperature_2m_min_c": 25.7,
+      "temperature_2m_max_c": 29.1,
+      "temperature_2m_min_c": 25.9,
       "wind_speed_10m_max_kmh": 16.8
     }
   },
@@ -5328,7 +5328,7 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 5.9,
-      "temperature_2m_max_c": 30.0,
+      "temperature_2m_max_c": 29.9,
       "temperature_2m_min_c": 24.6,
       "wind_speed_10m_max_kmh": 14.5
     }
@@ -5349,8 +5349,8 @@
     "value": {
       "precipitation_hours": 22.0,
       "precipitation_sum_mm": 7.3,
-      "temperature_2m_max_c": 29.4,
-      "temperature_2m_min_c": 25.6,
+      "temperature_2m_max_c": 29.6,
+      "temperature_2m_min_c": 25.8,
       "wind_speed_10m_max_kmh": 15.3
     }
   },
@@ -5412,8 +5412,8 @@
     "value": {
       "precipitation_hours": 16.0,
       "precipitation_sum_mm": 4.2,
-      "temperature_2m_max_c": 29.4,
-      "temperature_2m_min_c": 26.1,
+      "temperature_2m_max_c": 29.6,
+      "temperature_2m_min_c": 26.2,
       "wind_speed_10m_max_kmh": 16.2
     }
   },
@@ -5475,8 +5475,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 7.6,
-      "temperature_2m_max_c": 29.6,
-      "temperature_2m_min_c": 26.0,
+      "temperature_2m_max_c": 29.8,
+      "temperature_2m_min_c": 26.2,
       "wind_speed_10m_max_kmh": 17.8
     }
   },
@@ -5517,8 +5517,8 @@
     "value": {
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 8.3,
-      "temperature_2m_max_c": 29.5,
-      "temperature_2m_min_c": 25.3,
+      "temperature_2m_max_c": 29.4,
+      "temperature_2m_min_c": 25.2,
       "wind_speed_10m_max_kmh": 17.6
     }
   },
@@ -5538,8 +5538,8 @@
     "value": {
       "precipitation_hours": 22.0,
       "precipitation_sum_mm": 5.4,
-      "temperature_2m_max_c": 29.1,
-      "temperature_2m_min_c": 26.6,
+      "temperature_2m_max_c": 29.3,
+      "temperature_2m_min_c": 26.7,
       "wind_speed_10m_max_kmh": 21.1
     }
   },
@@ -5580,8 +5580,8 @@
     "value": {
       "precipitation_hours": 22.0,
       "precipitation_sum_mm": 8.6,
-      "temperature_2m_max_c": 29.5,
-      "temperature_2m_min_c": 25.5,
+      "temperature_2m_max_c": 29.4,
+      "temperature_2m_min_c": 25.4,
       "wind_speed_10m_max_kmh": 17.7
     }
   },
@@ -5601,8 +5601,8 @@
     "value": {
       "precipitation_hours": 20.0,
       "precipitation_sum_mm": 4.6,
-      "temperature_2m_max_c": 28.9,
-      "temperature_2m_min_c": 26.2,
+      "temperature_2m_max_c": 29.1,
+      "temperature_2m_min_c": 26.3,
       "wind_speed_10m_max_kmh": 20.9
     }
   },
@@ -5644,7 +5644,7 @@
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 5.1,
       "temperature_2m_max_c": 30.0,
-      "temperature_2m_min_c": 25.4,
+      "temperature_2m_min_c": 25.3,
       "wind_speed_10m_max_kmh": 17.9
     }
   },
@@ -5664,8 +5664,8 @@
     "value": {
       "precipitation_hours": 17.0,
       "precipitation_sum_mm": 2.9,
-      "temperature_2m_max_c": 29.5,
-      "temperature_2m_min_c": 26.3,
+      "temperature_2m_max_c": 29.6,
+      "temperature_2m_min_c": 26.4,
       "wind_speed_10m_max_kmh": 20.2
     }
   },
@@ -5706,8 +5706,8 @@
     "value": {
       "precipitation_hours": 16.0,
       "precipitation_sum_mm": 4.4,
-      "temperature_2m_max_c": 29.6,
-      "temperature_2m_min_c": 25.3,
+      "temperature_2m_max_c": 29.5,
+      "temperature_2m_min_c": 25.2,
       "wind_speed_10m_max_kmh": 16.3
     }
   },
@@ -5727,8 +5727,8 @@
     "value": {
       "precipitation_hours": 20.0,
       "precipitation_sum_mm": 4.6,
-      "temperature_2m_max_c": 29.1,
-      "temperature_2m_min_c": 26.2,
+      "temperature_2m_max_c": 29.2,
+      "temperature_2m_min_c": 26.3,
       "wind_speed_10m_max_kmh": 18.4
     }
   },
@@ -5790,8 +5790,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 6.1,
-      "temperature_2m_max_c": 29.6,
-      "temperature_2m_min_c": 26.0,
+      "temperature_2m_max_c": 29.8,
+      "temperature_2m_min_c": 26.2,
       "wind_speed_10m_max_kmh": 17.5
     }
   },
@@ -5832,8 +5832,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 10.4,
-      "temperature_2m_max_c": 28.5,
-      "temperature_2m_min_c": 23.9,
+      "temperature_2m_max_c": 28.4,
+      "temperature_2m_min_c": 23.8,
       "wind_speed_10m_max_kmh": 12.3
     }
   },
@@ -5853,8 +5853,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 13.8,
-      "temperature_2m_max_c": 28.2,
-      "temperature_2m_min_c": 25.0,
+      "temperature_2m_max_c": 28.4,
+      "temperature_2m_min_c": 25.1,
       "wind_speed_10m_max_kmh": 14.1
     }
   },
@@ -5895,8 +5895,8 @@
     "value": {
       "precipitation_hours": 19.0,
       "precipitation_sum_mm": 3.7,
-      "temperature_2m_max_c": 30.0,
-      "temperature_2m_min_c": 24.2,
+      "temperature_2m_max_c": 29.9,
+      "temperature_2m_min_c": 24.1,
       "wind_speed_10m_max_kmh": 13.7
     }
   },
@@ -5916,8 +5916,8 @@
     "value": {
       "precipitation_hours": 19.0,
       "precipitation_sum_mm": 5.6,
-      "temperature_2m_max_c": 29.4,
-      "temperature_2m_min_c": 25.1,
+      "temperature_2m_max_c": 29.5,
+      "temperature_2m_min_c": 25.3,
       "wind_speed_10m_max_kmh": 16.2
     }
   },
@@ -5959,7 +5959,7 @@
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 8.7,
       "temperature_2m_max_c": 29.7,
-      "temperature_2m_min_c": 24.1,
+      "temperature_2m_min_c": 24.0,
       "wind_speed_10m_max_kmh": 12.6
     }
   },
@@ -5979,8 +5979,8 @@
     "value": {
       "precipitation_hours": 22.0,
       "precipitation_sum_mm": 9.1,
-      "temperature_2m_max_c": 29.6,
-      "temperature_2m_min_c": 24.8,
+      "temperature_2m_max_c": 29.7,
+      "temperature_2m_min_c": 24.9,
       "wind_speed_10m_max_kmh": 14.6
     }
   },
@@ -6022,7 +6022,7 @@
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 16.4,
       "temperature_2m_max_c": 28.6,
-      "temperature_2m_min_c": 24.2,
+      "temperature_2m_min_c": 24.1,
       "wind_speed_10m_max_kmh": 12.9
     }
   },
@@ -6042,8 +6042,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 16.1,
-      "temperature_2m_max_c": 28.5,
-      "temperature_2m_min_c": 25.0,
+      "temperature_2m_max_c": 28.6,
+      "temperature_2m_min_c": 25.1,
       "wind_speed_10m_max_kmh": 15.3
     }
   },
@@ -6084,8 +6084,8 @@
     "value": {
       "precipitation_hours": 20.0,
       "precipitation_sum_mm": 5.6,
-      "temperature_2m_max_c": 29.2,
-      "temperature_2m_min_c": 24.1,
+      "temperature_2m_max_c": 29.1,
+      "temperature_2m_min_c": 24.0,
       "wind_speed_10m_max_kmh": 12.4
     }
   },
@@ -6105,8 +6105,8 @@
     "value": {
       "precipitation_hours": 22.0,
       "precipitation_sum_mm": 5.7,
-      "temperature_2m_max_c": 28.9,
-      "temperature_2m_min_c": 24.6,
+      "temperature_2m_max_c": 29.0,
+      "temperature_2m_min_c": 24.7,
       "wind_speed_10m_max_kmh": 14.8
     }
   },
@@ -6147,8 +6147,8 @@
     "value": {
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 4.7,
-      "temperature_2m_max_c": 29.4,
-      "temperature_2m_min_c": 24.0,
+      "temperature_2m_max_c": 29.3,
+      "temperature_2m_min_c": 23.9,
       "wind_speed_10m_max_kmh": 13.0
     }
   },
@@ -6168,8 +6168,8 @@
     "value": {
       "precipitation_hours": 24.0,
       "precipitation_sum_mm": 7.3,
-      "temperature_2m_max_c": 29.0,
-      "temperature_2m_min_c": 24.6,
+      "temperature_2m_max_c": 29.2,
+      "temperature_2m_min_c": 24.8,
       "wind_speed_10m_max_kmh": 14.6
     }
   },
@@ -6231,8 +6231,8 @@
     "value": {
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 6.9,
-      "temperature_2m_max_c": 29.3,
-      "temperature_2m_min_c": 24.4,
+      "temperature_2m_max_c": 29.4,
+      "temperature_2m_min_c": 24.6,
       "wind_speed_10m_max_kmh": 15.3
     }
   },
@@ -6294,8 +6294,8 @@
     "value": {
       "precipitation_hours": 17.0,
       "precipitation_sum_mm": 4.0,
-      "temperature_2m_max_c": 29.1,
-      "temperature_2m_min_c": 24.7,
+      "temperature_2m_max_c": 29.3,
+      "temperature_2m_min_c": 24.9,
       "wind_speed_10m_max_kmh": 14.7
     }
   },
@@ -6336,8 +6336,8 @@
     "value": {
       "precipitation_hours": 16.0,
       "precipitation_sum_mm": 4.9,
-      "temperature_2m_max_c": 29.5,
-      "temperature_2m_min_c": 24.5,
+      "temperature_2m_max_c": 29.4,
+      "temperature_2m_min_c": 24.4,
       "wind_speed_10m_max_kmh": 10.9
     }
   },
@@ -6357,8 +6357,8 @@
     "value": {
       "precipitation_hours": 16.0,
       "precipitation_sum_mm": 2.8,
-      "temperature_2m_max_c": 29.1,
-      "temperature_2m_min_c": 25.2,
+      "temperature_2m_max_c": 29.3,
+      "temperature_2m_min_c": 25.3,
       "wind_speed_10m_max_kmh": 10.2
     }
   },
@@ -6399,8 +6399,8 @@
     "value": {
       "precipitation_hours": 10.0,
       "precipitation_sum_mm": 2.9,
-      "temperature_2m_max_c": 30.5,
-      "temperature_2m_min_c": 24.8,
+      "temperature_2m_max_c": 30.4,
+      "temperature_2m_min_c": 24.7,
       "wind_speed_10m_max_kmh": 10.7
     }
   },
@@ -6420,8 +6420,8 @@
     "value": {
       "precipitation_hours": 12.0,
       "precipitation_sum_mm": 1.5,
-      "temperature_2m_max_c": 29.7,
-      "temperature_2m_min_c": 25.5,
+      "temperature_2m_max_c": 29.9,
+      "temperature_2m_min_c": 25.6,
       "wind_speed_10m_max_kmh": 11.9
     }
   },
@@ -6462,8 +6462,8 @@
     "value": {
       "precipitation_hours": 19.0,
       "precipitation_sum_mm": 12.1,
-      "temperature_2m_max_c": 30.2,
-      "temperature_2m_min_c": 25.0,
+      "temperature_2m_max_c": 30.1,
+      "temperature_2m_min_c": 24.9,
       "wind_speed_10m_max_kmh": 12.9
     }
   },
@@ -6483,8 +6483,8 @@
     "value": {
       "precipitation_hours": 14.0,
       "precipitation_sum_mm": 4.9,
-      "temperature_2m_max_c": 30.0,
-      "temperature_2m_min_c": 25.4,
+      "temperature_2m_max_c": 30.1,
+      "temperature_2m_min_c": 25.6,
       "wind_speed_10m_max_kmh": 14.9
     }
   },
@@ -6526,7 +6526,7 @@
       "precipitation_hours": 22.0,
       "precipitation_sum_mm": 26.0,
       "temperature_2m_max_c": 27.0,
-      "temperature_2m_min_c": 24.7,
+      "temperature_2m_min_c": 24.6,
       "wind_speed_10m_max_kmh": 9.4
     }
   },
@@ -6546,8 +6546,8 @@
     "value": {
       "precipitation_hours": 22.0,
       "precipitation_sum_mm": 25.5,
-      "temperature_2m_max_c": 27.3,
-      "temperature_2m_min_c": 24.9,
+      "temperature_2m_max_c": 27.4,
+      "temperature_2m_min_c": 25.0,
       "wind_speed_10m_max_kmh": 11.6
     }
   },
@@ -6588,8 +6588,8 @@
     "value": {
       "precipitation_hours": 21.0,
       "precipitation_sum_mm": 8.4,
-      "temperature_2m_max_c": 29.4,
-      "temperature_2m_min_c": 24.0,
+      "temperature_2m_max_c": 29.3,
+      "temperature_2m_min_c": 23.9,
       "wind_speed_10m_max_kmh": 15.1
     }
   },
@@ -6609,8 +6609,8 @@
     "value": {
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 10.3,
-      "temperature_2m_max_c": 28.8,
-      "temperature_2m_min_c": 25.4,
+      "temperature_2m_max_c": 29.0,
+      "temperature_2m_min_c": 25.5,
       "wind_speed_10m_max_kmh": 18.0
     }
   },
@@ -6651,8 +6651,8 @@
     "value": {
       "precipitation_hours": 22.0,
       "precipitation_sum_mm": 5.7,
-      "temperature_2m_max_c": 30.5,
-      "temperature_2m_min_c": 23.6,
+      "temperature_2m_max_c": 30.4,
+      "temperature_2m_min_c": 23.5,
       "wind_speed_10m_max_kmh": 17.0
     }
   },
@@ -6672,8 +6672,8 @@
     "value": {
       "precipitation_hours": 23.0,
       "precipitation_sum_mm": 8.2,
-      "temperature_2m_max_c": 30.0,
-      "temperature_2m_min_c": 24.2,
+      "temperature_2m_max_c": 30.1,
+      "temperature_2m_min_c": 24.3,
       "wind_speed_10m_max_kmh": 20.1
     }
   },
@@ -6715,7 +6715,7 @@
       "precipitation_hours": 11.0,
       "precipitation_sum_mm": 3.4,
       "temperature_2m_max_c": 30.3,
-      "temperature_2m_min_c": 24.4,
+      "temperature_2m_min_c": 24.3,
       "wind_speed_10m_max_kmh": 10.9
     }
   },
@@ -6735,8 +6735,8 @@
     "value": {
       "precipitation_hours": 14.0,
       "precipitation_sum_mm": 2.9,
-      "temperature_2m_max_c": 29.8,
-      "temperature_2m_min_c": 25.3,
+      "temperature_2m_max_c": 30.0,
+      "temperature_2m_min_c": 25.4,
       "wind_speed_10m_max_kmh": 13.5
     }
   },
@@ -6777,7 +6777,7 @@
     "value": {
       "precipitation_hours": 8.0,
       "precipitation_sum_mm": 2.5,
-      "temperature_2m_max_c": 30.3,
+      "temperature_2m_max_c": 30.2,
       "temperature_2m_min_c": 25.5,
       "wind_speed_10m_max_kmh": 12.3
     }
@@ -6798,8 +6798,8 @@
     "value": {
       "precipitation_hours": 12.0,
       "precipitation_sum_mm": 1.6,
-      "temperature_2m_max_c": 29.9,
-      "temperature_2m_min_c": 26.0,
+      "temperature_2m_max_c": 30.1,
+      "temperature_2m_min_c": 26.2,
       "wind_speed_10m_max_kmh": 14.3
     }
   },
@@ -6861,8 +6861,8 @@
     "value": {
       "precipitation_hours": 17.0,
       "precipitation_sum_mm": 6.7,
-      "temperature_2m_max_c": 29.2,
-      "temperature_2m_min_c": 25.8,
+      "temperature_2m_max_c": 29.3,
+      "temperature_2m_min_c": 25.9,
       "wind_speed_10m_max_kmh": 12.8
     }
   },
@@ -6903,7 +6903,7 @@
     "value": {
       "precipitation_hours": 11.0,
       "precipitation_sum_mm": 7.5,
-      "temperature_2m_max_c": 31.0,
+      "temperature_2m_max_c": 30.9,
       "temperature_2m_min_c": 24.3,
       "wind_speed_10m_max_kmh": 11.5
     }
@@ -6924,8 +6924,8 @@
     "value": {
       "precipitation_hours": 14.0,
       "precipitation_sum_mm": 11.2,
-      "temperature_2m_max_c": 30.3,
-      "temperature_2m_min_c": 24.5,
+      "temperature_2m_max_c": 30.4,
+      "temperature_2m_min_c": 24.7,
       "wind_speed_10m_max_kmh": 13.8
     }
   },
@@ -6967,7 +6967,7 @@
       "precipitation_hours": 6.0,
       "precipitation_sum_mm": 0.8,
       "temperature_2m_max_c": 30.9,
-      "temperature_2m_min_c": 24.7,
+      "temperature_2m_min_c": 24.6,
       "wind_speed_10m_max_kmh": 11.2
     }
   },
@@ -6987,8 +6987,8 @@
     "value": {
       "precipitation_hours": 5.0,
       "precipitation_sum_mm": 1.1,
-      "temperature_2m_max_c": 30.4,
-      "temperature_2m_min_c": 25.2,
+      "temperature_2m_max_c": 30.6,
+      "temperature_2m_min_c": 25.3,
       "wind_speed_10m_max_kmh": 13.1
     }
   },
@@ -7030,7 +7030,7 @@
       "precipitation_hours": 16.0,
       "precipitation_sum_mm": 7.0,
       "temperature_2m_max_c": 31.6,
-      "temperature_2m_min_c": 25.1,
+      "temperature_2m_min_c": 25.0,
       "wind_speed_10m_max_kmh": 8.7
     }
   },
@@ -7050,8 +7050,8 @@
     "value": {
       "precipitation_hours": 5.0,
       "precipitation_sum_mm": 1.3,
-      "temperature_2m_max_c": 30.6,
-      "temperature_2m_min_c": 25.7,
+      "temperature_2m_max_c": 30.8,
+      "temperature_2m_min_c": 25.9,
       "wind_speed_10m_max_kmh": 10.9
     }
   },
@@ -7093,7 +7093,7 @@
       "precipitation_hours": 18.0,
       "precipitation_sum_mm": 12.8,
       "temperature_2m_max_c": 30.6,
-      "temperature_2m_min_c": 24.9,
+      "temperature_2m_min_c": 24.8,
       "wind_speed_10m_max_kmh": 10.9
     }
   },
@@ -7113,8 +7113,8 @@
     "value": {
       "precipitation_hours": 14.0,
       "precipitation_sum_mm": 16.9,
-      "temperature_2m_max_c": 29.9,
-      "temperature_2m_min_c": 25.3,
+      "temperature_2m_max_c": 30.1,
+      "temperature_2m_min_c": 25.4,
       "wind_speed_10m_max_kmh": 12.0
     }
   },
@@ -7156,7 +7156,7 @@
       "precipitation_hours": 14.0,
       "precipitation_sum_mm": 3.2,
       "temperature_2m_max_c": 31.1,
-      "temperature_2m_min_c": 24.6,
+      "temperature_2m_min_c": 24.5,
       "wind_speed_10m_max_kmh": 13.6
     }
   },
@@ -7176,8 +7176,8 @@
     "value": {
       "precipitation_hours": 9.0,
       "precipitation_sum_mm": 1.8,
-      "temperature_2m_max_c": 30.7,
-      "temperature_2m_min_c": 25.2,
+      "temperature_2m_max_c": 30.8,
+      "temperature_2m_min_c": 25.4,
       "wind_speed_10m_max_kmh": 15.4
     }
   },
@@ -7239,8 +7239,8 @@
     "value": {
       "precipitation_hours": 7.0,
       "precipitation_sum_mm": 3.3,
-      "temperature_2m_max_c": 30.7,
-      "temperature_2m_min_c": 23.6,
+      "temperature_2m_max_c": 30.9,
+      "temperature_2m_min_c": 23.8,
       "wind_speed_10m_max_kmh": 17.1
     }
   },
@@ -7282,7 +7282,7 @@
       "precipitation_hours": 10.0,
       "precipitation_sum_mm": 6.0,
       "temperature_2m_max_c": 31.0,
-      "temperature_2m_min_c": 23.8,
+      "temperature_2m_min_c": 23.7,
       "wind_speed_10m_max_kmh": 13.4
     }
   },
@@ -7302,8 +7302,8 @@
     "value": {
       "precipitation_hours": 12.0,
       "precipitation_sum_mm": 5.0,
-      "temperature_2m_max_c": 30.1,
-      "temperature_2m_min_c": 24.2,
+      "temperature_2m_max_c": 30.3,
+      "temperature_2m_min_c": 24.4,
       "wind_speed_10m_max_kmh": 16.5
     }
   },
@@ -7344,8 +7344,8 @@
     "value": {
       "precipitation_hours": 7.0,
       "precipitation_sum_mm": 0.8,
-      "temperature_2m_max_c": 30.7,
-      "temperature_2m_min_c": 25.5,
+      "temperature_2m_max_c": 30.6,
+      "temperature_2m_min_c": 25.4,
       "wind_speed_10m_max_kmh": 13.0
     }
   },
@@ -7365,8 +7365,8 @@
     "value": {
       "precipitation_hours": 9.0,
       "precipitation_sum_mm": 0.9,
-      "temperature_2m_max_c": 30.5,
-      "temperature_2m_min_c": 26.7,
+      "temperature_2m_max_c": 30.6,
+      "temperature_2m_min_c": 26.8,
       "wind_speed_10m_max_kmh": 14.0
     }
   },
@@ -7428,8 +7428,8 @@
     "value": {
       "precipitation_hours": 3.0,
       "precipitation_sum_mm": 0.3,
-      "temperature_2m_max_c": 31.8,
-      "temperature_2m_min_c": 26.0,
+      "temperature_2m_max_c": 32.0,
+      "temperature_2m_min_c": 26.2,
       "wind_speed_10m_max_kmh": 11.6
     }
   },
@@ -7470,8 +7470,8 @@
     "value": {
       "precipitation_hours": 7.0,
       "precipitation_sum_mm": 7.0,
-      "temperature_2m_max_c": 31.6,
-      "temperature_2m_min_c": 24.6,
+      "temperature_2m_max_c": 31.5,
+      "temperature_2m_min_c": 24.5,
       "wind_speed_10m_max_kmh": 9.9
     }
   },
@@ -7491,8 +7491,8 @@
     "value": {
       "precipitation_hours": 5.0,
       "precipitation_sum_mm": 5.3,
-      "temperature_2m_max_c": 31.8,
-      "temperature_2m_min_c": 25.8,
+      "temperature_2m_max_c": 31.9,
+      "temperature_2m_min_c": 25.9,
       "wind_speed_10m_max_kmh": 11.3
     }
   },
@@ -7533,7 +7533,7 @@
     "value": {
       "precipitation_hours": 6.0,
       "precipitation_sum_mm": 3.1,
-      "temperature_2m_max_c": 32.2,
+      "temperature_2m_max_c": 32.1,
       "temperature_2m_min_c": 24.6,
       "wind_speed_10m_max_kmh": 10.1
     }
@@ -7554,8 +7554,8 @@
     "value": {
       "precipitation_hours": 6.0,
       "precipitation_sum_mm": 3.3,
-      "temperature_2m_max_c": 32.8,
-      "temperature_2m_min_c": 25.9,
+      "temperature_2m_max_c": 33.0,
+      "temperature_2m_min_c": 26.0,
       "wind_speed_10m_max_kmh": 15.6
     }
   },
@@ -7617,8 +7617,8 @@
     "value": {
       "precipitation_hours": 3.0,
       "precipitation_sum_mm": 0.4,
-      "temperature_2m_max_c": 33.8,
-      "temperature_2m_min_c": 26.3,
+      "temperature_2m_max_c": 33.9,
+      "temperature_2m_min_c": 26.4,
       "wind_speed_10m_max_kmh": 7.8
     }
   },
@@ -7680,8 +7680,8 @@
     "value": {
       "precipitation_hours": 2.0,
       "precipitation_sum_mm": 0.5,
-      "temperature_2m_max_c": 34.9,
-      "temperature_2m_min_c": 25.3,
+      "temperature_2m_max_c": 35.0,
+      "temperature_2m_min_c": 25.5,
       "wind_speed_10m_max_kmh": 12.2
     }
   },
@@ -7722,8 +7722,8 @@
     "value": {
       "precipitation_hours": 3.0,
       "precipitation_sum_mm": 0.6,
-      "temperature_2m_max_c": 36.0,
-      "temperature_2m_min_c": 26.1,
+      "temperature_2m_max_c": 35.9,
+      "temperature_2m_min_c": 26.0,
       "wind_speed_10m_max_kmh": 9.4
     }
   },
@@ -7743,8 +7743,8 @@
     "value": {
       "precipitation_hours": 5.0,
       "precipitation_sum_mm": 2.5,
-      "temperature_2m_max_c": 36.6,
-      "temperature_2m_min_c": 27.5,
+      "temperature_2m_max_c": 36.8,
+      "temperature_2m_min_c": 27.6,
       "wind_speed_10m_max_kmh": 10.7
     }
   },
@@ -7806,8 +7806,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 36.9,
-      "temperature_2m_min_c": 26.4,
+      "temperature_2m_max_c": 37.1,
+      "temperature_2m_min_c": 26.5,
       "wind_speed_10m_max_kmh": 11.3
     }
   },
@@ -7848,8 +7848,8 @@
     "value": {
       "precipitation_hours": 1.0,
       "precipitation_sum_mm": 0.1,
-      "temperature_2m_max_c": 35.7,
-      "temperature_2m_min_c": 23.3,
+      "temperature_2m_max_c": 35.6,
+      "temperature_2m_min_c": 23.2,
       "wind_speed_10m_max_kmh": 9.9
     }
   },
@@ -7869,8 +7869,8 @@
     "value": {
       "precipitation_hours": 1.0,
       "precipitation_sum_mm": 0.1,
-      "temperature_2m_max_c": 35.0,
-      "temperature_2m_min_c": 25.4,
+      "temperature_2m_max_c": 35.1,
+      "temperature_2m_min_c": 25.6,
       "wind_speed_10m_max_kmh": 13.2
     }
   },
@@ -7912,7 +7912,7 @@
       "precipitation_hours": 4.0,
       "precipitation_sum_mm": 2.1,
       "temperature_2m_max_c": 35.3,
-      "temperature_2m_min_c": 24.8,
+      "temperature_2m_min_c": 24.7,
       "wind_speed_10m_max_kmh": 11.7
     }
   },
@@ -7932,8 +7932,8 @@
     "value": {
       "precipitation_hours": 1.0,
       "precipitation_sum_mm": 1.1,
-      "temperature_2m_max_c": 34.6,
-      "temperature_2m_min_c": 26.6,
+      "temperature_2m_max_c": 34.7,
+      "temperature_2m_min_c": 26.7,
       "wind_speed_10m_max_kmh": 14.0
     }
   },
@@ -7974,7 +7974,7 @@
     "value": {
       "precipitation_hours": 4.0,
       "precipitation_sum_mm": 1.1,
-      "temperature_2m_max_c": 35.0,
+      "temperature_2m_max_c": 34.9,
       "temperature_2m_min_c": 25.6,
       "wind_speed_10m_max_kmh": 10.3
     }
@@ -7995,8 +7995,8 @@
     "value": {
       "precipitation_hours": 2.0,
       "precipitation_sum_mm": 0.4,
-      "temperature_2m_max_c": 33.6,
-      "temperature_2m_min_c": 27.0,
+      "temperature_2m_max_c": 33.8,
+      "temperature_2m_min_c": 27.2,
       "wind_speed_10m_max_kmh": 13.3
     }
   },
@@ -8037,7 +8037,7 @@
     "value": {
       "precipitation_hours": 4.0,
       "precipitation_sum_mm": 0.6,
-      "temperature_2m_max_c": 36.4,
+      "temperature_2m_max_c": 36.3,
       "temperature_2m_min_c": 25.7,
       "wind_speed_10m_max_kmh": 9.6
     }
@@ -8058,8 +8058,8 @@
     "value": {
       "precipitation_hours": 3.0,
       "precipitation_sum_mm": 1.0,
-      "temperature_2m_max_c": 36.3,
-      "temperature_2m_min_c": 26.8,
+      "temperature_2m_max_c": 36.4,
+      "temperature_2m_min_c": 27.0,
       "wind_speed_10m_max_kmh": 10.1
     }
   },
@@ -8121,8 +8121,8 @@
     "value": {
       "precipitation_hours": 2.0,
       "precipitation_sum_mm": 0.2,
-      "temperature_2m_max_c": 37.1,
-      "temperature_2m_min_c": 27.3,
+      "temperature_2m_max_c": 37.3,
+      "temperature_2m_min_c": 27.4,
       "wind_speed_10m_max_kmh": 12.1
     }
   },
@@ -8164,7 +8164,7 @@
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
       "temperature_2m_max_c": 37.8,
-      "temperature_2m_min_c": 26.3,
+      "temperature_2m_min_c": 26.2,
       "wind_speed_10m_max_kmh": 10.2
     }
   },
@@ -8184,8 +8184,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 37.8,
-      "temperature_2m_min_c": 28.0,
+      "temperature_2m_max_c": 37.9,
+      "temperature_2m_min_c": 28.1,
       "wind_speed_10m_max_kmh": 13.7
     }
   },
@@ -8247,8 +8247,8 @@
     "value": {
       "precipitation_hours": 4.0,
       "precipitation_sum_mm": 1.4,
-      "temperature_2m_max_c": 37.8,
-      "temperature_2m_min_c": 28.5,
+      "temperature_2m_max_c": 37.9,
+      "temperature_2m_min_c": 28.7,
       "wind_speed_10m_max_kmh": 11.9
     }
   },
@@ -8289,7 +8289,7 @@
     "value": {
       "precipitation_hours": 2.0,
       "precipitation_sum_mm": 0.6,
-      "temperature_2m_max_c": 36.5,
+      "temperature_2m_max_c": 36.4,
       "temperature_2m_min_c": 26.9,
       "wind_speed_10m_max_kmh": 11.2
     }
@@ -8310,8 +8310,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 36.9,
-      "temperature_2m_min_c": 28.5,
+      "temperature_2m_max_c": 37.1,
+      "temperature_2m_min_c": 28.6,
       "wind_speed_10m_max_kmh": 13.1
     }
   },
@@ -8353,7 +8353,7 @@
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
       "temperature_2m_max_c": 37.3,
-      "temperature_2m_min_c": 25.4,
+      "temperature_2m_min_c": 25.3,
       "wind_speed_10m_max_kmh": 13.6
     }
   },
@@ -8373,8 +8373,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 37.8,
-      "temperature_2m_min_c": 27.5,
+      "temperature_2m_max_c": 38.0,
+      "temperature_2m_min_c": 27.6,
       "wind_speed_10m_max_kmh": 14.9
     }
   },
@@ -8415,7 +8415,7 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 37.7,
+      "temperature_2m_max_c": 37.6,
       "temperature_2m_min_c": 25.0,
       "wind_speed_10m_max_kmh": 10.7
     }
@@ -8436,8 +8436,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 38.1,
-      "temperature_2m_min_c": 27.4,
+      "temperature_2m_max_c": 38.3,
+      "temperature_2m_min_c": 27.5,
       "wind_speed_10m_max_kmh": 13.9
     }
   },
@@ -8478,7 +8478,7 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 37.2,
+      "temperature_2m_max_c": 37.1,
       "temperature_2m_min_c": 25.2,
       "wind_speed_10m_max_kmh": 15.1
     }
@@ -8499,8 +8499,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 37.6,
-      "temperature_2m_min_c": 27.3,
+      "temperature_2m_max_c": 37.8,
+      "temperature_2m_min_c": 27.5,
       "wind_speed_10m_max_kmh": 15.2
     }
   },
@@ -8541,7 +8541,7 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 37.3,
+      "temperature_2m_max_c": 37.2,
       "temperature_2m_min_c": 25.6,
       "wind_speed_10m_max_kmh": 14.2
     }
@@ -8562,8 +8562,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 37.5,
-      "temperature_2m_min_c": 27.6,
+      "temperature_2m_max_c": 37.7,
+      "temperature_2m_min_c": 27.8,
       "wind_speed_10m_max_kmh": 12.0
     }
   },
@@ -8604,8 +8604,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 37.6,
-      "temperature_2m_min_c": 24.9,
+      "temperature_2m_max_c": 37.5,
+      "temperature_2m_min_c": 24.8,
       "wind_speed_10m_max_kmh": 10.6
     }
   },
@@ -8625,8 +8625,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 37.1,
-      "temperature_2m_min_c": 27.0,
+      "temperature_2m_max_c": 37.2,
+      "temperature_2m_min_c": 27.1,
       "wind_speed_10m_max_kmh": 11.2
     }
   },
@@ -8688,8 +8688,8 @@
     "value": {
       "precipitation_hours": 4.0,
       "precipitation_sum_mm": 0.7,
-      "temperature_2m_max_c": 36.0,
-      "temperature_2m_min_c": 27.4,
+      "temperature_2m_max_c": 36.2,
+      "temperature_2m_min_c": 27.6,
       "wind_speed_10m_max_kmh": 10.7
     }
   },
@@ -8730,7 +8730,7 @@
     "value": {
       "precipitation_hours": 2.0,
       "precipitation_sum_mm": 0.2,
-      "temperature_2m_max_c": 36.9,
+      "temperature_2m_max_c": 36.8,
       "temperature_2m_min_c": 26.2,
       "wind_speed_10m_max_kmh": 9.1
     }
@@ -8751,8 +8751,8 @@
     "value": {
       "precipitation_hours": 3.0,
       "precipitation_sum_mm": 0.7,
-      "temperature_2m_max_c": 35.6,
-      "temperature_2m_min_c": 27.2,
+      "temperature_2m_max_c": 35.8,
+      "temperature_2m_min_c": 27.3,
       "wind_speed_10m_max_kmh": 9.8
     }
   },
@@ -8794,7 +8794,7 @@
       "precipitation_hours": 2.0,
       "precipitation_sum_mm": 0.2,
       "temperature_2m_max_c": 37.4,
-      "temperature_2m_min_c": 25.9,
+      "temperature_2m_min_c": 25.8,
       "wind_speed_10m_max_kmh": 8.6
     }
   },
@@ -8814,8 +8814,8 @@
     "value": {
       "precipitation_hours": 3.0,
       "precipitation_sum_mm": 1.9,
-      "temperature_2m_max_c": 36.6,
-      "temperature_2m_min_c": 27.2,
+      "temperature_2m_max_c": 36.8,
+      "temperature_2m_min_c": 27.3,
       "wind_speed_10m_max_kmh": 9.0
     }
   },
@@ -8857,7 +8857,7 @@
       "precipitation_hours": 6.0,
       "precipitation_sum_mm": 0.9,
       "temperature_2m_max_c": 36.9,
-      "temperature_2m_min_c": 27.1,
+      "temperature_2m_min_c": 27.0,
       "wind_speed_10m_max_kmh": 10.3
     }
   },
@@ -8877,8 +8877,8 @@
     "value": {
       "precipitation_hours": 6.0,
       "precipitation_sum_mm": 1.6,
-      "temperature_2m_max_c": 35.9,
-      "temperature_2m_min_c": 27.8,
+      "temperature_2m_max_c": 36.0,
+      "temperature_2m_min_c": 27.9,
       "wind_speed_10m_max_kmh": 10.7
     }
   },
@@ -8919,7 +8919,7 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 37.0,
+      "temperature_2m_max_c": 36.9,
       "temperature_2m_min_c": 25.8,
       "wind_speed_10m_max_kmh": 9.3
     }
@@ -8940,8 +8940,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 36.9,
-      "temperature_2m_min_c": 27.4,
+      "temperature_2m_max_c": 37.1,
+      "temperature_2m_min_c": 27.6,
       "wind_speed_10m_max_kmh": 13.0
     }
   },
@@ -8983,7 +8983,7 @@
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
       "temperature_2m_max_c": 36.6,
-      "temperature_2m_min_c": 26.8,
+      "temperature_2m_min_c": 26.7,
       "wind_speed_10m_max_kmh": 11.4
     }
   },
@@ -9003,8 +9003,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 37.2,
-      "temperature_2m_min_c": 28.2,
+      "temperature_2m_max_c": 37.3,
+      "temperature_2m_min_c": 28.4,
       "wind_speed_10m_max_kmh": 11.2
     }
   },
@@ -9045,8 +9045,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 37.1,
-      "temperature_2m_min_c": 25.9,
+      "temperature_2m_max_c": 37.0,
+      "temperature_2m_min_c": 25.8,
       "wind_speed_10m_max_kmh": 9.5
     }
   },
@@ -9066,8 +9066,8 @@
     "value": {
       "precipitation_hours": 2.0,
       "precipitation_sum_mm": 1.9,
-      "temperature_2m_max_c": 36.6,
-      "temperature_2m_min_c": 27.6,
+      "temperature_2m_max_c": 36.8,
+      "temperature_2m_min_c": 27.8,
       "wind_speed_10m_max_kmh": 11.8
     }
   },
@@ -9129,8 +9129,8 @@
     "value": {
       "precipitation_hours": 4.0,
       "precipitation_sum_mm": 3.2,
-      "temperature_2m_max_c": 33.8,
-      "temperature_2m_min_c": 26.6,
+      "temperature_2m_max_c": 34.0,
+      "temperature_2m_min_c": 26.8,
       "wind_speed_10m_max_kmh": 11.5
     }
   },
@@ -9172,7 +9172,7 @@
       "precipitation_hours": 2.0,
       "precipitation_sum_mm": 0.4,
       "temperature_2m_max_c": 37.2,
-      "temperature_2m_min_c": 25.1,
+      "temperature_2m_min_c": 25.0,
       "wind_speed_10m_max_kmh": 9.6
     }
   },
@@ -9192,8 +9192,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 35.9,
-      "temperature_2m_min_c": 26.5,
+      "temperature_2m_max_c": 36.0,
+      "temperature_2m_min_c": 26.6,
       "wind_speed_10m_max_kmh": 12.1
     }
   },
@@ -9235,7 +9235,7 @@
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
       "temperature_2m_max_c": 37.4,
-      "temperature_2m_min_c": 24.6,
+      "temperature_2m_min_c": 24.5,
       "wind_speed_10m_max_kmh": 14.3
     }
   },
@@ -9255,8 +9255,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 37.0,
-      "temperature_2m_min_c": 26.4,
+      "temperature_2m_max_c": 37.2,
+      "temperature_2m_min_c": 26.5,
       "wind_speed_10m_max_kmh": 13.3
     }
   },
@@ -9297,7 +9297,7 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 36.5,
+      "temperature_2m_max_c": 36.4,
       "temperature_2m_min_c": 24.0,
       "wind_speed_10m_max_kmh": 16.8
     }
@@ -9318,8 +9318,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 36.8,
-      "temperature_2m_min_c": 26.0,
+      "temperature_2m_max_c": 37.0,
+      "temperature_2m_min_c": 26.2,
       "wind_speed_10m_max_kmh": 16.8
     }
   },
@@ -9360,7 +9360,7 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 35.8,
+      "temperature_2m_max_c": 35.7,
       "temperature_2m_min_c": 23.4,
       "wind_speed_10m_max_kmh": 11.8
     }
@@ -9381,8 +9381,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 35.5,
-      "temperature_2m_min_c": 25.4,
+      "temperature_2m_max_c": 35.7,
+      "temperature_2m_min_c": 25.5,
       "wind_speed_10m_max_kmh": 16.1
     }
   },
@@ -9423,8 +9423,8 @@
     "value": {
       "precipitation_hours": 4.0,
       "precipitation_sum_mm": 1.4,
-      "temperature_2m_max_c": 35.6,
-      "temperature_2m_min_c": 25.5,
+      "temperature_2m_max_c": 35.5,
+      "temperature_2m_min_c": 25.4,
       "wind_speed_10m_max_kmh": 11.3
     }
   },
@@ -9444,8 +9444,8 @@
     "value": {
       "precipitation_hours": 4.0,
       "precipitation_sum_mm": 1.3,
-      "temperature_2m_max_c": 34.4,
-      "temperature_2m_min_c": 26.7,
+      "temperature_2m_max_c": 34.5,
+      "temperature_2m_min_c": 26.9,
       "wind_speed_10m_max_kmh": 11.5
     }
   },
@@ -9486,8 +9486,8 @@
     "value": {
       "precipitation_hours": 8.0,
       "precipitation_sum_mm": 5.7,
-      "temperature_2m_max_c": 32.5,
-      "temperature_2m_min_c": 23.5,
+      "temperature_2m_max_c": 32.4,
+      "temperature_2m_min_c": 23.4,
       "wind_speed_10m_max_kmh": 10.1
     }
   },
@@ -9507,8 +9507,8 @@
     "value": {
       "precipitation_hours": 7.0,
       "precipitation_sum_mm": 4.1,
-      "temperature_2m_max_c": 31.8,
-      "temperature_2m_min_c": 23.4,
+      "temperature_2m_max_c": 32.0,
+      "temperature_2m_min_c": 23.6,
       "wind_speed_10m_max_kmh": 10.3
     }
   },
@@ -9550,7 +9550,7 @@
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
       "temperature_2m_max_c": 33.4,
-      "temperature_2m_min_c": 24.3,
+      "temperature_2m_min_c": 24.2,
       "wind_speed_10m_max_kmh": 10.2
     }
   },
@@ -9570,8 +9570,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 32.2,
-      "temperature_2m_min_c": 25.1,
+      "temperature_2m_max_c": 32.3,
+      "temperature_2m_min_c": 25.2,
       "wind_speed_10m_max_kmh": 13.5
     }
   },
@@ -9633,8 +9633,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 33.2,
-      "temperature_2m_min_c": 26.9,
+      "temperature_2m_max_c": 33.4,
+      "temperature_2m_min_c": 27.0,
       "wind_speed_10m_max_kmh": 10.0
     }
   },
@@ -9675,7 +9675,7 @@
     "value": {
       "precipitation_hours": 3.0,
       "precipitation_sum_mm": 1.7,
-      "temperature_2m_max_c": 33.7,
+      "temperature_2m_max_c": 33.6,
       "temperature_2m_min_c": 25.5,
       "wind_speed_10m_max_kmh": 8.7
     }
@@ -9696,8 +9696,8 @@
     "value": {
       "precipitation_hours": 2.0,
       "precipitation_sum_mm": 0.3,
-      "temperature_2m_max_c": 34.3,
-      "temperature_2m_min_c": 26.7,
+      "temperature_2m_max_c": 34.5,
+      "temperature_2m_min_c": 26.8,
       "wind_speed_10m_max_kmh": 11.7
     }
   },
@@ -9738,8 +9738,8 @@
     "value": {
       "precipitation_hours": 2.0,
       "precipitation_sum_mm": 0.3,
-      "temperature_2m_max_c": 35.4,
-      "temperature_2m_min_c": 24.5,
+      "temperature_2m_max_c": 35.3,
+      "temperature_2m_min_c": 24.4,
       "wind_speed_10m_max_kmh": 10.1
     }
   },
@@ -9759,8 +9759,8 @@
     "value": {
       "precipitation_hours": 3.0,
       "precipitation_sum_mm": 1.3,
-      "temperature_2m_max_c": 34.9,
-      "temperature_2m_min_c": 26.1,
+      "temperature_2m_max_c": 35.1,
+      "temperature_2m_min_c": 26.3,
       "wind_speed_10m_max_kmh": 12.0
     }
   },
@@ -9801,8 +9801,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 36.4,
-      "temperature_2m_min_c": 24.5,
+      "temperature_2m_max_c": 36.3,
+      "temperature_2m_min_c": 24.4,
       "wind_speed_10m_max_kmh": 10.8
     }
   },
@@ -9822,8 +9822,8 @@
     "value": {
       "precipitation_hours": 2.0,
       "precipitation_sum_mm": 0.3,
-      "temperature_2m_max_c": 35.9,
-      "temperature_2m_min_c": 26.3,
+      "temperature_2m_max_c": 36.1,
+      "temperature_2m_min_c": 26.5,
       "wind_speed_10m_max_kmh": 12.9
     }
   },
@@ -9864,8 +9864,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 36.7,
-      "temperature_2m_min_c": 24.6,
+      "temperature_2m_max_c": 36.6,
+      "temperature_2m_min_c": 24.5,
       "wind_speed_10m_max_kmh": 12.6
     }
   },
@@ -9885,8 +9885,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 36.2,
-      "temperature_2m_min_c": 26.1,
+      "temperature_2m_max_c": 36.3,
+      "temperature_2m_min_c": 26.2,
       "wind_speed_10m_max_kmh": 12.2
     }
   },
@@ -9927,7 +9927,7 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 36.3,
+      "temperature_2m_max_c": 36.2,
       "temperature_2m_min_c": 24.6,
       "wind_speed_10m_max_kmh": 14.4
     }
@@ -9948,8 +9948,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 36.6,
-      "temperature_2m_min_c": 26.3,
+      "temperature_2m_max_c": 36.7,
+      "temperature_2m_min_c": 26.5,
       "wind_speed_10m_max_kmh": 12.7
     }
   },
@@ -9990,7 +9990,7 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 36.0,
+      "temperature_2m_max_c": 35.9,
       "temperature_2m_min_c": 23.9,
       "wind_speed_10m_max_kmh": 12.8
     }
@@ -10011,8 +10011,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 36.4,
-      "temperature_2m_min_c": 26.1,
+      "temperature_2m_max_c": 36.5,
+      "temperature_2m_min_c": 26.3,
       "wind_speed_10m_max_kmh": 13.0
     }
   },
@@ -10054,7 +10054,7 @@
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
       "temperature_2m_max_c": 36.0,
-      "temperature_2m_min_c": 22.7,
+      "temperature_2m_min_c": 22.6,
       "wind_speed_10m_max_kmh": 12.1
     }
   },
@@ -10074,8 +10074,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 36.6,
-      "temperature_2m_min_c": 25.1,
+      "temperature_2m_max_c": 36.8,
+      "temperature_2m_min_c": 25.3,
       "wind_speed_10m_max_kmh": 13.5
     }
   },
@@ -10117,7 +10117,7 @@
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
       "temperature_2m_max_c": 35.5,
-      "temperature_2m_min_c": 23.4,
+      "temperature_2m_min_c": 23.3,
       "wind_speed_10m_max_kmh": 13.7
     }
   },
@@ -10137,8 +10137,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 36.0,
-      "temperature_2m_min_c": 25.4,
+      "temperature_2m_max_c": 36.1,
+      "temperature_2m_min_c": 25.6,
       "wind_speed_10m_max_kmh": 15.6
     }
   },
@@ -10200,8 +10200,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 35.9,
-      "temperature_2m_min_c": 24.4,
+      "temperature_2m_max_c": 36.0,
+      "temperature_2m_min_c": 24.6,
       "wind_speed_10m_max_kmh": 12.1
     }
   },
@@ -10242,7 +10242,7 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 35.6,
+      "temperature_2m_max_c": 35.5,
       "temperature_2m_min_c": 21.7,
       "wind_speed_10m_max_kmh": 11.7
     }
@@ -10263,8 +10263,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 35.6,
-      "temperature_2m_min_c": 24.1,
+      "temperature_2m_max_c": 35.8,
+      "temperature_2m_min_c": 24.3,
       "wind_speed_10m_max_kmh": 11.7
     }
   },
@@ -10326,8 +10326,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 35.2,
-      "temperature_2m_min_c": 23.7,
+      "temperature_2m_max_c": 35.4,
+      "temperature_2m_min_c": 23.8,
       "wind_speed_10m_max_kmh": 12.4
     }
   },
@@ -10389,8 +10389,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 34.9,
-      "temperature_2m_min_c": 23.3,
+      "temperature_2m_max_c": 35.0,
+      "temperature_2m_min_c": 23.5,
       "wind_speed_10m_max_kmh": 11.3
     }
   },
@@ -10452,8 +10452,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 34.6,
-      "temperature_2m_min_c": 23.6,
+      "temperature_2m_max_c": 34.7,
+      "temperature_2m_min_c": 23.8,
       "wind_speed_10m_max_kmh": 13.7
     }
   },
@@ -10494,8 +10494,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 34.5,
-      "temperature_2m_min_c": 20.9,
+      "temperature_2m_max_c": 34.4,
+      "temperature_2m_min_c": 20.8,
       "wind_speed_10m_max_kmh": 10.4
     }
   },
@@ -10515,8 +10515,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 33.7,
-      "temperature_2m_min_c": 22.8,
+      "temperature_2m_max_c": 33.8,
+      "temperature_2m_min_c": 22.9,
       "wind_speed_10m_max_kmh": 12.5
     }
   },
@@ -10557,7 +10557,7 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 34.3,
+      "temperature_2m_max_c": 34.2,
       "temperature_2m_min_c": 20.2,
       "wind_speed_10m_max_kmh": 9.8
     }
@@ -10578,8 +10578,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 33.5,
-      "temperature_2m_min_c": 22.6,
+      "temperature_2m_max_c": 33.6,
+      "temperature_2m_min_c": 22.7,
       "wind_speed_10m_max_kmh": 13.5
     }
   },
@@ -10641,8 +10641,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 33.7,
-      "temperature_2m_min_c": 22.5,
+      "temperature_2m_max_c": 33.9,
+      "temperature_2m_min_c": 22.7,
       "wind_speed_10m_max_kmh": 13.6
     }
   },
@@ -10683,8 +10683,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 34.7,
-      "temperature_2m_min_c": 21.2,
+      "temperature_2m_max_c": 34.6,
+      "temperature_2m_min_c": 21.1,
       "wind_speed_10m_max_kmh": 13.0
     }
   },
@@ -10704,8 +10704,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 34.4,
-      "temperature_2m_min_c": 23.0,
+      "temperature_2m_max_c": 34.5,
+      "temperature_2m_min_c": 23.2,
       "wind_speed_10m_max_kmh": 15.5
     }
   },
@@ -10747,7 +10747,7 @@
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
       "temperature_2m_max_c": 32.9,
-      "temperature_2m_min_c": 22.5,
+      "temperature_2m_min_c": 22.4,
       "wind_speed_10m_max_kmh": 11.7
     }
   },
@@ -10767,8 +10767,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 33.1,
-      "temperature_2m_min_c": 24.4,
+      "temperature_2m_max_c": 33.3,
+      "temperature_2m_min_c": 24.6,
       "wind_speed_10m_max_kmh": 15.0
     }
   },
@@ -10810,7 +10810,7 @@
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
       "temperature_2m_max_c": 32.4,
-      "temperature_2m_min_c": 20.2,
+      "temperature_2m_min_c": 20.1,
       "wind_speed_10m_max_kmh": 11.2
     }
   },
@@ -10830,8 +10830,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 31.4,
-      "temperature_2m_min_c": 21.9,
+      "temperature_2m_max_c": 31.6,
+      "temperature_2m_min_c": 22.1,
       "wind_speed_10m_max_kmh": 12.7
     }
   },
@@ -10872,8 +10872,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 33.3,
-      "temperature_2m_min_c": 17.8,
+      "temperature_2m_max_c": 33.2,
+      "temperature_2m_min_c": 17.7,
       "wind_speed_10m_max_kmh": 9.8
     }
   },
@@ -10893,8 +10893,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 31.7,
-      "temperature_2m_min_c": 20.5,
+      "temperature_2m_max_c": 31.9,
+      "temperature_2m_min_c": 20.6,
       "wind_speed_10m_max_kmh": 9.8
     }
   },
@@ -10935,8 +10935,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 34.2,
-      "temperature_2m_min_c": 19.0,
+      "temperature_2m_max_c": 34.1,
+      "temperature_2m_min_c": 18.9,
       "wind_speed_10m_max_kmh": 8.8
     }
   },
@@ -10956,8 +10956,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 32.6,
-      "temperature_2m_min_c": 20.9,
+      "temperature_2m_max_c": 32.7,
+      "temperature_2m_min_c": 21.0,
       "wind_speed_10m_max_kmh": 9.5
     }
   },
@@ -10999,7 +10999,7 @@
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
       "temperature_2m_max_c": 34.8,
-      "temperature_2m_min_c": 21.0,
+      "temperature_2m_min_c": 20.9,
       "wind_speed_10m_max_kmh": 10.8
     }
   },
@@ -11019,8 +11019,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 34.4,
-      "temperature_2m_min_c": 22.4,
+      "temperature_2m_max_c": 34.6,
+      "temperature_2m_min_c": 22.5,
       "wind_speed_10m_max_kmh": 12.4
     }
   },
@@ -11061,7 +11061,7 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 34.6,
+      "temperature_2m_max_c": 34.5,
       "temperature_2m_min_c": 23.4,
       "wind_speed_10m_max_kmh": 11.2
     }
@@ -11082,8 +11082,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 34.1,
-      "temperature_2m_min_c": 25.0,
+      "temperature_2m_max_c": 34.2,
+      "temperature_2m_min_c": 25.2,
       "wind_speed_10m_max_kmh": 12.4
     }
   },
@@ -11124,7 +11124,7 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 35.7,
+      "temperature_2m_max_c": 35.6,
       "temperature_2m_min_c": 22.1,
       "wind_speed_10m_max_kmh": 11.1
     }
@@ -11145,8 +11145,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 34.2,
-      "temperature_2m_min_c": 24.0,
+      "temperature_2m_max_c": 34.4,
+      "temperature_2m_min_c": 24.2,
       "wind_speed_10m_max_kmh": 11.5
     }
   },
@@ -11187,8 +11187,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 34.9,
-      "temperature_2m_min_c": 21.2,
+      "temperature_2m_max_c": 34.8,
+      "temperature_2m_min_c": 21.1,
       "wind_speed_10m_max_kmh": 10.4
     }
   },
@@ -11208,8 +11208,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 33.5,
-      "temperature_2m_min_c": 23.3,
+      "temperature_2m_max_c": 33.7,
+      "temperature_2m_min_c": 23.5,
       "wind_speed_10m_max_kmh": 10.2
     }
   },
@@ -11250,7 +11250,7 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 35.1,
+      "temperature_2m_max_c": 35.0,
       "temperature_2m_min_c": 19.4,
       "wind_speed_10m_max_kmh": 10.5
     }
@@ -11271,8 +11271,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 32.8,
-      "temperature_2m_min_c": 21.7,
+      "temperature_2m_max_c": 32.9,
+      "temperature_2m_min_c": 21.8,
       "wind_speed_10m_max_kmh": 12.6
     }
   },
@@ -11313,7 +11313,7 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 35.9,
+      "temperature_2m_max_c": 35.8,
       "temperature_2m_min_c": 19.1,
       "wind_speed_10m_max_kmh": 10.4
     }
@@ -11334,8 +11334,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 33.7,
-      "temperature_2m_min_c": 21.8,
+      "temperature_2m_max_c": 33.8,
+      "temperature_2m_min_c": 21.9,
       "wind_speed_10m_max_kmh": 12.6
     }
   },
@@ -11376,7 +11376,7 @@
     "value": {
       "precipitation_hours": 1.0,
       "precipitation_sum_mm": 0.1,
-      "temperature_2m_max_c": 34.4,
+      "temperature_2m_max_c": 34.3,
       "temperature_2m_min_c": 21.3,
       "wind_speed_10m_max_kmh": 8.8
     }
@@ -11397,8 +11397,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 32.8,
-      "temperature_2m_min_c": 23.2,
+      "temperature_2m_max_c": 33.0,
+      "temperature_2m_min_c": 23.3,
       "wind_speed_10m_max_kmh": 8.8
     }
   },
@@ -11439,7 +11439,7 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 34.4,
+      "temperature_2m_max_c": 34.3,
       "temperature_2m_min_c": 22.4,
       "wind_speed_10m_max_kmh": 7.1
     }
@@ -11460,8 +11460,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 33.5,
-      "temperature_2m_min_c": 24.1,
+      "temperature_2m_max_c": 33.6,
+      "temperature_2m_min_c": 24.2,
       "wind_speed_10m_max_kmh": 9.7
     }
   },
@@ -11502,7 +11502,7 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 33.0,
+      "temperature_2m_max_c": 32.9,
       "temperature_2m_min_c": 21.5,
       "wind_speed_10m_max_kmh": 10.3
     }
@@ -11523,8 +11523,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 33.2,
-      "temperature_2m_min_c": 23.1,
+      "temperature_2m_max_c": 33.3,
+      "temperature_2m_min_c": 23.2,
       "wind_speed_10m_max_kmh": 11.0
     }
   },
@@ -11565,7 +11565,7 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 33.2,
+      "temperature_2m_max_c": 33.1,
       "temperature_2m_min_c": 19.4,
       "wind_speed_10m_max_kmh": 9.0
     }
@@ -11586,8 +11586,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 32.8,
-      "temperature_2m_min_c": 22.9,
+      "temperature_2m_max_c": 32.9,
+      "temperature_2m_min_c": 23.0,
       "wind_speed_10m_max_kmh": 11.2
     }
   },
@@ -11628,8 +11628,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 34.5,
-      "temperature_2m_min_c": 19.5,
+      "temperature_2m_max_c": 34.4,
+      "temperature_2m_min_c": 19.4,
       "wind_speed_10m_max_kmh": 10.2
     }
   },
@@ -11649,8 +11649,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 33.5,
-      "temperature_2m_min_c": 21.7,
+      "temperature_2m_max_c": 33.7,
+      "temperature_2m_min_c": 21.9,
       "wind_speed_10m_max_kmh": 12.6
     }
   },
@@ -11691,7 +11691,7 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 34.1,
+      "temperature_2m_max_c": 34.0,
       "temperature_2m_min_c": 21.5,
       "wind_speed_10m_max_kmh": 9.8
     }
@@ -11712,8 +11712,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 33.2,
-      "temperature_2m_min_c": 23.4,
+      "temperature_2m_max_c": 33.4,
+      "temperature_2m_min_c": 23.6,
       "wind_speed_10m_max_kmh": 9.7
     }
   },
@@ -11755,7 +11755,7 @@
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
       "temperature_2m_max_c": 34.1,
-      "temperature_2m_min_c": 22.0,
+      "temperature_2m_min_c": 21.9,
       "wind_speed_10m_max_kmh": 13.5
     }
   },
@@ -11775,8 +11775,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 32.0,
-      "temperature_2m_min_c": 23.7,
+      "temperature_2m_max_c": 32.1,
+      "temperature_2m_min_c": 23.9,
       "wind_speed_10m_max_kmh": 13.5
     }
   },
@@ -11818,7 +11818,7 @@
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
       "temperature_2m_max_c": 34.8,
-      "temperature_2m_min_c": 21.5,
+      "temperature_2m_min_c": 21.4,
       "wind_speed_10m_max_kmh": 12.6
     }
   },
@@ -11838,8 +11838,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 33.1,
-      "temperature_2m_min_c": 23.1,
+      "temperature_2m_max_c": 33.3,
+      "temperature_2m_min_c": 23.3,
       "wind_speed_10m_max_kmh": 13.9
     }
   },
@@ -11881,7 +11881,7 @@
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
       "temperature_2m_max_c": 35.2,
-      "temperature_2m_min_c": 21.8,
+      "temperature_2m_min_c": 21.7,
       "wind_speed_10m_max_kmh": 10.6
     }
   },
@@ -11901,8 +11901,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 33.2,
-      "temperature_2m_min_c": 23.4,
+      "temperature_2m_max_c": 33.4,
+      "temperature_2m_min_c": 23.6,
       "wind_speed_10m_max_kmh": 12.8
     }
   },
@@ -11964,8 +11964,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 32.8,
-      "temperature_2m_min_c": 23.1,
+      "temperature_2m_max_c": 32.9,
+      "temperature_2m_min_c": 23.3,
       "wind_speed_10m_max_kmh": 10.8
     }
   },
@@ -12006,8 +12006,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 35.4,
-      "temperature_2m_min_c": 21.2,
+      "temperature_2m_max_c": 35.3,
+      "temperature_2m_min_c": 21.1,
       "wind_speed_10m_max_kmh": 10.6
     }
   },
@@ -12027,8 +12027,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 33.3,
-      "temperature_2m_min_c": 22.8,
+      "temperature_2m_max_c": 33.4,
+      "temperature_2m_min_c": 23.0,
       "wind_speed_10m_max_kmh": 10.6
     }
   },
@@ -12069,8 +12069,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 34.8,
-      "temperature_2m_min_c": 21.0,
+      "temperature_2m_max_c": 34.7,
+      "temperature_2m_min_c": 20.9,
       "wind_speed_10m_max_kmh": 11.6
     }
   },
@@ -12090,8 +12090,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 32.7,
-      "temperature_2m_min_c": 22.9,
+      "temperature_2m_max_c": 32.9,
+      "temperature_2m_min_c": 23.1,
       "wind_speed_10m_max_kmh": 12.1
     }
   },
@@ -12132,7 +12132,7 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 33.3,
+      "temperature_2m_max_c": 33.2,
       "temperature_2m_min_c": 20.4,
       "wind_speed_10m_max_kmh": 10.5
     }
@@ -12153,8 +12153,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 31.2,
-      "temperature_2m_min_c": 22.5,
+      "temperature_2m_max_c": 31.3,
+      "temperature_2m_min_c": 22.7,
       "wind_speed_10m_max_kmh": 13.0
     }
   },
@@ -12195,8 +12195,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 33.5,
-      "temperature_2m_min_c": 18.7,
+      "temperature_2m_max_c": 33.4,
+      "temperature_2m_min_c": 18.6,
       "wind_speed_10m_max_kmh": 10.8
     }
   },
@@ -12216,8 +12216,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 31.5,
-      "temperature_2m_min_c": 20.8,
+      "temperature_2m_max_c": 31.7,
+      "temperature_2m_min_c": 21.0,
       "wind_speed_10m_max_kmh": 14.4
     }
   },
@@ -12259,7 +12259,7 @@
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
       "temperature_2m_max_c": 32.3,
-      "temperature_2m_min_c": 20.5,
+      "temperature_2m_min_c": 20.4,
       "wind_speed_10m_max_kmh": 10.8
     }
   },
@@ -12279,8 +12279,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 31.3,
-      "temperature_2m_min_c": 22.5,
+      "temperature_2m_max_c": 31.4,
+      "temperature_2m_min_c": 22.6,
       "wind_speed_10m_max_kmh": 15.7
     }
   },
@@ -12321,8 +12321,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 32.5,
-      "temperature_2m_min_c": 17.5,
+      "temperature_2m_max_c": 32.4,
+      "temperature_2m_min_c": 17.4,
       "wind_speed_10m_max_kmh": 11.5
     }
   },
@@ -12342,8 +12342,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 30.6,
-      "temperature_2m_min_c": 20.0,
+      "temperature_2m_max_c": 30.7,
+      "temperature_2m_min_c": 20.2,
       "wind_speed_10m_max_kmh": 14.4
     }
   },
@@ -12384,8 +12384,8 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 33.4,
-      "temperature_2m_min_c": 18.2,
+      "temperature_2m_max_c": 33.3,
+      "temperature_2m_min_c": 18.1,
       "wind_speed_10m_max_kmh": 11.3
     }
   },
@@ -12405,9 +12405,72 @@
     "value": {
       "precipitation_hours": 0.0,
       "precipitation_sum_mm": 0.0,
-      "temperature_2m_max_c": 32.1,
-      "temperature_2m_min_c": 19.9,
+      "temperature_2m_max_c": 32.2,
+      "temperature_2m_min_c": 20.1,
       "wind_speed_10m_max_kmh": 12.4
+    }
+  },
+  {
+    "confidence": "medium",
+    "id": "daily-colaba-2026-12-16",
+    "location": {
+      "latitude": 18.9067,
+      "longitude": 72.8147,
+      "name": "Colaba",
+      "zone": "South Mumbai"
+    },
+    "observed_date": "2026-12-16",
+    "severity": "normal",
+    "source": "open_meteo_archive",
+    "type": "daily_rainfall",
+    "value": {
+      "precipitation_hours": 0.0,
+      "precipitation_sum_mm": 0.0,
+      "temperature_2m_max_c": 28.0,
+      "temperature_2m_min_c": 21.0,
+      "wind_speed_10m_max_kmh": 16.7
+    }
+  },
+  {
+    "confidence": "medium",
+    "id": "daily-powai-2026-12-16",
+    "location": {
+      "latitude": 19.1176,
+      "longitude": 72.906,
+      "name": "Powai",
+      "zone": "Eastern Suburbs"
+    },
+    "observed_date": "2026-12-16",
+    "severity": "normal",
+    "source": "open_meteo_archive",
+    "type": "daily_rainfall",
+    "value": {
+      "precipitation_hours": 0.0,
+      "precipitation_sum_mm": 0.0,
+      "temperature_2m_max_c": 33.6,
+      "temperature_2m_min_c": 18.7,
+      "wind_speed_10m_max_kmh": 10.2
+    }
+  },
+  {
+    "confidence": "medium",
+    "id": "daily-santacruz-2026-12-16",
+    "location": {
+      "latitude": 19.0896,
+      "longitude": 72.8656,
+      "name": "Santacruz",
+      "zone": "Western Suburbs"
+    },
+    "observed_date": "2026-12-16",
+    "severity": "normal",
+    "source": "open_meteo_archive",
+    "type": "daily_rainfall",
+    "value": {
+      "precipitation_hours": 0.0,
+      "precipitation_sum_mm": 0.0,
+      "temperature_2m_max_c": 31.7,
+      "temperature_2m_min_c": 21.1,
+      "wind_speed_10m_max_kmh": 9.9
     }
   }
 ]
