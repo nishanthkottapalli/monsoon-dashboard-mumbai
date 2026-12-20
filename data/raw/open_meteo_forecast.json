@@ -5,9 +5,9 @@
       "interval": 900,
       "precipitation": 0.0,
       "rain": 0.0,
-      "time": "2026-12-21T01:30",
+      "time": "2026-12-21T05:00",
       "weather_code": 3,
-      "wind_speed_10m": 5.3
+      "wind_speed_10m": 7.6
     },
     "current_units": {
       "interval": "seconds",
@@ -23,11 +23,11 @@
         0,
         0,
         0,
-        2,
         0,
         0,
         0,
-        2
+        0,
+        0
       ],
       "precipitation_sum": [
         0.0,
@@ -82,7 +82,7 @@
       "wind_speed_10m_max": "km/h"
     },
     "elevation": 12.0,
-    "generationtime_ms": 66.53225421905518,
+    "generationtime_ms": 2.6966333389282227,
     "hourly": {
       "precipitation": [
         0.0,
@@ -1419,9 +1419,9 @@
       "interval": 900,
       "precipitation": 0.0,
       "rain": 0.0,
-      "time": "2026-12-21T01:30",
+      "time": "2026-12-21T05:00",
       "weather_code": 3,
-      "wind_speed_10m": 3.6
+      "wind_speed_10m": 7.8
     },
     "current_units": {
       "interval": "seconds",
@@ -1437,11 +1437,11 @@
         0,
         0,
         0,
-        2,
         0,
         0,
         0,
-        2
+        0,
+        0
       ],
       "precipitation_sum": [
         0.0,
@@ -1496,7 +1496,7 @@
       "wind_speed_10m_max": "km/h"
     },
     "elevation": 6.0,
-    "generationtime_ms": 1.0279417037963867,
+    "generationtime_ms": 0.30112266540527344,
     "hourly": {
       "precipitation": [
         0.0,
@@ -2833,9 +2833,9 @@
       "interval": 900,
       "precipitation": 0.0,
       "rain": 0.0,
-      "time": "2026-12-21T01:30",
+      "time": "2026-12-21T05:00",
       "weather_code": 3,
-      "wind_speed_10m": 2.7
+      "wind_speed_10m": 5.4
     },
     "current_units": {
       "interval": "seconds",
@@ -2851,11 +2851,11 @@
         0,
         0,
         0,
-        2,
         0,
         0,
         0,
-        2
+        0,
+        0
       ],
       "precipitation_sum": [
         0.0,
@@ -2910,7 +2910,7 @@
       "wind_speed_10m_max": "km/h"
     },
     "elevation": 43.0,
-    "generationtime_ms": 0.6197690963745117,
+    "generationtime_ms": 0.31197071075439453,
     "hourly": {
       "precipitation": [
         0.0,
