@@ -1272,7 +1272,7 @@
       "wind_speed_10m_max": "km/h"
     },
     "elevation": 12.0,
-    "generationtime_ms": 2.2902488708496094,
+    "generationtime_ms": 35.8273983001709,
     "latitude": 18.80492,
     "longitude": 72.92036,
     "station": {
@@ -2558,7 +2558,7 @@
       "wind_speed_10m_max": "km/h"
     },
     "elevation": 6.0,
-    "generationtime_ms": 1.439213752746582,
+    "generationtime_ms": 1.0573863983154297,
     "latitude": 19.086115,
     "longitude": 72.85291,
     "station": {
@@ -3844,7 +3844,7 @@
       "wind_speed_10m_max": "km/h"
     },
     "elevation": 43.0,
-    "generationtime_ms": 7.0667266845703125,
+    "generationtime_ms": 1.844644546508789,
     "latitude": 19.156414,
     "longitude": 72.9249,
     "station": {
