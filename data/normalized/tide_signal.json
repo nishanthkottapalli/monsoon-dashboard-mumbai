@@ -1,15 +1,8 @@
 {
   "confidence": "low",
   "disclaimer": "Approximate non-official tide signal. Use official BMC/Mumbai Port tide tables for safety-critical decisions.",
-  "generated_at": "2026-12-31T11:59:40.180904+05:30",
+  "generated_at": "2026-12-31T21:57:38.752004+05:30",
   "high_tide_windows": [
-    {
-      "confidence": "low",
-      "risk_window_end": "2026-12-31T15:55:00+05:30",
-      "risk_window_start": "2026-12-31T11:55:00+05:30",
-      "source_type": "computed_estimate",
-      "time": "2026-12-31T13:55:00+05:30"
-    },
     {
       "confidence": "low",
       "risk_window_end": "2027-01-01T04:20:00+05:30",
@@ -23,6 +16,13 @@
       "risk_window_start": "2027-01-01T12:45:00+05:30",
       "source_type": "computed_estimate",
       "time": "2027-01-01T14:45:00+05:30"
+    },
+    {
+      "confidence": "low",
+      "risk_window_end": "2027-01-02T05:10:00+05:30",
+      "risk_window_start": "2027-01-02T01:10:00+05:30",
+      "source_type": "computed_estimate",
+      "time": "2027-01-02T03:10:00+05:30"
     }
   ],
   "source": "computed_semidiurnal_tide_estimate",
